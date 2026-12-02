@@ -8,9 +8,24 @@
   <!-- SEO & Canonical Metadata -->
   <meta name="description" content="The Clinlo Architecture. Pre-Launch Access • COMING SOON IN ATP.">
   <meta name="keywords" content="Clinlo, 3D biometric mapping, preventive wellness, biomarker telemetry, non-invasive biometrics">
-  <meta name="author" content="CLINLO / OSGYM (PG VENTURES — Proprietor: Mood Pavan Ganesh Naik)">
+  <meta name="author" content="CLINLO / OSGYM (PG VENTURES)">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://clinlo.com/">
+  <script>
+    (function(){
+      if (location.protocol !== 'http:' && location.protocol !== 'https:') return;
+      var p = location.pathname;
+      var clean = p.endsWith('/index.html')
+        ? (p.slice(0, -10) || '/')
+        : (p.endsWith('.html') ? (p.slice(0, -5) || '/') : null);
+      if (clean) {
+        clean = clean.replace(/^\/+/, '/');
+        if (clean !== p && window.history && window.history.replaceState) {
+          try { window.history.replaceState(null, '', clean + location.search + location.hash); } catch (e) {}
+        }
+      }
+    })();
+  </script>
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
@@ -1723,19 +1738,6 @@
       color: #0284c7;
     }
 
-    .footer-admin-link {
-      color: #94a3b8;
-      font-size: 0.82rem;
-      text-decoration: none;
-      transition: color 0.2s ease;
-      cursor: pointer;
-    }
-
-    .footer-admin-link:hover {
-      color: #0284c7;
-      text-decoration: underline;
-    }
-
     .form-guarantee {
       display: none;
     }
@@ -2355,7 +2357,7 @@
         <div id="interactive-3d" class="studio-viewport-card" aria-label="Interactive 3D Biometric Explorer">
           <!-- Floating Controls inside Viewport -->
           <div class="viewport-overlay-controls" style="justify-content: flex-end;">
-            <a href="./vibrant_optimized.html?v=20261126" target="_blank" rel="noopener" class="fullscreen-btn" aria-label="Open Fullscreen Studio">
+            <a href="./studio?v=20261126" target="_blank" rel="noopener" class="fullscreen-btn" aria-label="Open Fullscreen Studio">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
               <span>Full Screen</span>
             </a>
@@ -2436,7 +2438,7 @@
             </div>
             <h3 class="feature-title">Zero-Trust Telemetry</h3>
             <p class="feature-text">
-              Cryptographically verified, end-to-end encrypted biometric data architecture designed from the ground up for India&rsquo;s DPDP Act 2023 &amp; DPDP Rules 2025 with AES-256-GCM encryption and an immutable consent ledger.
+              Cryptographically verified, end-to-end encrypted biometric data architecture designed from the ground up for India&rsquo;s DPDP Act 2023 &amp; DPDP Rules 2025 with an immutable consent ledger.
             </p>
             <div class="feature-metric-badge">DPDP-READY • ENCRYPTED CONSENT LEDGER</div>
           </div>
@@ -2578,18 +2580,18 @@
                 <input type="checkbox" id="waitlist-consent-core" name="consent_core">
                 <span>
                   I confirm I am <strong>18+ years old</strong> and accept the
-                  <a href="./terms.html" target="_blank" rel="noopener">Terms of Service</a>,
-                  <a href="./privacy.html#standalone-dpdp-notice" target="_blank" rel="noopener">DPDP Privacy Notice</a>
+                  <a href="./terms" target="_blank" rel="noopener">Terms of Service</a>,
+                  <a href="./privacy#standalone-dpdp-notice" target="_blank" rel="noopener">DPDP Privacy Notice</a>
                   (core onboarding &amp; de-identified R&amp;D under s.17(2)(b)),
-                  <a href="./refund-policy.html" target="_blank" rel="noopener">Refund Policy</a> (24h unused cooling-off / 5–7 biz days), and
-                  <a href="./health-safety.html" target="_blank" rel="noopener">Health ATM Safety Rules</a>.
+                  <a href="./refund-policy" target="_blank" rel="noopener">Refund Policy</a> (24h unused cooling-off / 5–7 biz days), and
+                  <a href="./health-safety" target="_blank" rel="noopener">Health ATM Safety Rules</a>.
                 </span>
               </label>
               <label class="consent-check-label" for="waitlist-consent-partner">
                 <input type="checkbox" id="waitlist-consent-partner" name="consent_partner">
                 <span>
                   <span class="consent-optional-tag">OPTIONAL</span>
-                  Yes — I opt in to receive curated wellness perks and referrals from <strong>IRDAI-licensed insurance &amp; wellness partners</strong> (zero penalty if skipped; 1-click withdrawal in <a href="./privacy.html#rights-center" target="_blank" rel="noopener">Privacy Center</a>).
+                  Yes — I opt in to receive curated wellness perks and referrals from <strong>IRDAI-licensed insurance &amp; wellness partners</strong> (zero penalty if skipped; 1-click withdrawal in <a href="./privacy#rights-center" target="_blank" rel="noopener">Privacy Center</a>).
                 </span>
               </label>
             </div>
@@ -2602,7 +2604,7 @@
 
             <div class="form-trust-note">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-              <span>No Payment Required Today • Dispatched to admin@clinlo.com via CLINLO API or FormSubmit/Web3Forms relay • <a href="./pricing.html" style="color:#0369a1;">Transparent Pricing &amp; GST</a></span>
+              <span>No Payment Required Today • Priority Pre-Launch Concierge • <a href="./pricing" style="color:#0369a1;">Transparent Pricing</a></span>
             </div>
           </form>
 
@@ -2619,7 +2621,7 @@
                   <span>↻ Retry Transmission</span>
                 </button>
                 <a id="btn-mail-dispatch" href="#" class="btn-dispatch-action btn-mail" target="_blank" rel="noopener">
-                  <span>Email admin@clinlo.com</span>
+                  <span>Email pavan@clinlo.com</span>
                 </a>
                 <a id="btn-wa-dispatch" href="#" class="btn-dispatch-action btn-wa" target="_blank" rel="noopener">
                   <span>WhatsApp Concierge</span>
@@ -2657,22 +2659,21 @@
           <li><a href="#interactive-3d">Biometric 3D</a></li>
           <li><a href="#ecosystem">Technology</a></li>
           <li><a href="#waitlist">Memberships</a></li>
-          <li><a href="javascript:void(0)" onclick="clinloExportLeads()" title="Export Stored Leads CSV" class="footer-admin-link">Leads Ledger (CSV)</a></li>
         </ul>
       </div>
 
       <ul class="footer-legal-links" aria-label="Legal and Compliance Pages">
-        <li><a href="./about-contact.html">About &amp; Grievance Officer</a></li>
-        <li><a href="./pricing.html">Pricing &amp; GST</a></li>
-        <li><a href="./terms.html">Terms of Service</a></li>
-        <li><a href="./privacy.html">Privacy &amp; DPDP Rights</a></li>
-        <li><a href="./refund-policy.html">Refund &amp; Cancellation</a></li>
-        <li><a href="./shipping-delivery.html">Delivery &amp; Pickup</a></li>
-        <li><a href="./health-safety.html">Health ATM Safety</a></li>
+        <li><a href="./about-contact">About &amp; Grievance Officer</a></li>
+        <li><a href="./pricing">Pricing &amp; Billing</a></li>
+        <li><a href="./terms">Terms of Service</a></li>
+        <li><a href="./privacy">Privacy &amp; DPDP Rights</a></li>
+        <li><a href="./refund-policy">Refund &amp; Cancellation</a></li>
+        <li><a href="./shipping-delivery">Delivery &amp; Pickup</a></li>
+        <li><a href="./health-safety">Health ATM Safety</a></li>
       </ul>
 
       <div class="footer-bottom">
-        <div>&copy; 2026 CLINLO / OSGYM (PG VENTURES • Proprietor: Mood Pavan Ganesh Naik • UDYAM-AP-01-0150979 • 11-1-797, Aravinda Nagar Extension, Anantapur, Andhra Pradesh - 515001). Non-diagnostic preventive wellness technology.</div>
+        <div>&copy; 2026 CLINLO / OSGYM (PG VENTURES • Anantapur, Andhra Pradesh). Non-diagnostic preventive wellness technology.</div>
       </div>
     </div>
   </footer>
@@ -2842,7 +2843,7 @@
       }
       if (!iframe) return;
 
-      const isAlreadyMounted = Boolean(iframe.src && iframe.src !== 'about:blank' && iframe.src.includes('vibrant_optimized.html'));
+      const isAlreadyMounted = Boolean(iframe.src && iframe.src !== 'about:blank' && (iframe.src.includes('studio') || iframe.src.includes('vibrant_optimized')));
       let shouldReload = !isAlreadyMounted;
       if (isAlreadyMounted && fromUserAction && !is3DReady) {
         if (poster && poster.classList.contains('manual-fallback')) {
@@ -2863,7 +2864,7 @@
         if (fromUserAction && launchLabel) {
           launchLabel.textContent = 'Initializing 3D Studio...';
         }
-        // Keep poster intact until vibrant_optimized.html emits CLINLO_3D_READY
+        // Keep poster intact until studio emits CLINLO_3D_READY
         // after Stage 1 + compileAsync + first WebGL frame render. Never reveal an empty canvas.
         armStudioFallbackTimer();
         iframe.onload = () => {
@@ -2877,8 +2878,8 @@
           } catch (e) {}
         };
         iframe.src = studioMountAttempt === 1
-          ? './vibrant_optimized.html?v=20261126'
-          : `./vibrant_optimized.html?v=20261126&r=${studioMountAttempt}`;
+          ? './studio?v=20261126'
+          : `./studio?v=20261126&r=${studioMountAttempt}`;
       } else if (is3DReady) {
         if (poster) poster.classList.add('hidden');
       }
@@ -3019,7 +3020,7 @@
       }
     }
 
-    // Configurable backend endpoints (supports custom Cloudflare Worker / VPS, localhost fallback, or static FormSubmit)
+    // Configurable backend endpoints (supports custom Cloudflare Worker / VPS, localhost fallback, or static email relay)
     const hostName = (window.location.hostname || '').toLowerCase();
     const isLocalHost = hostName === 'localhost' || hostName === '127.0.0.1' || window.location.protocol === 'file:' || !hostName;
     const isPureStaticHost = hostName.endsWith('.github.io') || hostName === 'github.io' || hostName.endsWith('.pages.dev') || hostName.endsWith('.netlify.app') || hostName.endsWith('.vercel.app') || hostName === 'clinlo.com' || hostName === 'www.clinlo.com';
@@ -3228,7 +3229,6 @@
                 plan_name: planName,
                 plan_price: planPrice,
                 original_price: originalPrice,
-                target_admin: 'admin@clinlo.com',
                 sync_mail: true,
                 consent_accepted: true,
                 consent_bundle: consentBundle,
@@ -3284,7 +3284,7 @@
           }
         }
 
-        // 3.5 Webhook & Hardened FormSubmit Fallback (awaited & verified before confirming)
+        // 3.5 Webhook & Email Relay Fallback (awaited & verified before confirming)
         if (!emailTransmitted) {
           const webhookUrl = (window.CLINLO_WEBHOOK_URL || '').trim();
           if (webhookUrl) {
@@ -3310,7 +3310,6 @@
                   consent_accepted: true,
                   partner_insurance_opt_in: partnerOptIn ? 'YES_OPT_IN' : 'NO_SKIPPED',
                   consent_bundle: consentBundle,
-                  admin_target: 'admin@clinlo.com',
                   _hp_security_check: '',
                   timestamp: new Date().toISOString()
                 }),
@@ -3338,7 +3337,7 @@
           }
         }
 
-        // 3.6 Fast Web3Forms Static Relay (<200ms, if clinlo-web3forms-key is configured)
+        // 3.6 Primary Static Email Relay (<200ms, if clinlo-web3forms-key is configured)
         if (!emailTransmitted) {
           const web3FormsKey = (window.CLINLO_WEB3FORMS_KEY || '').trim();
           if (web3FormsKey) {
@@ -3359,7 +3358,6 @@
                 original_price: `₹${originalPrice}`,
                 consent_18_plus_terms_dpdp: 'ACCEPTED_2026-12-v1',
                 partner_insurance_opt_in: partnerOptIn ? 'YES_OPT_IN' : 'NO_SKIPPED',
-                admin_target: 'admin@clinlo.com',
                 timestamp: new Date().toISOString()
               };
               const wfRes = await fetch('https://api.web3forms.com/submit', {
@@ -3380,17 +3378,17 @@
                 staticTransmitted = true;
                 emailTransmitted = true;
               } else {
-                lastFailureReason = (wfData && wfData.message) || `Web3Forms rejected (HTTP ${wfRes.status})`;
+                lastFailureReason = (wfData && wfData.message) || `Concierge relay rejected (HTTP ${wfRes.status})`;
               }
             } catch (wfErr) {
               lastFailureReason = wfErr && wfErr.name === 'AbortError'
-                ? 'Web3Forms relay timed out'
-                : 'Web3Forms relay unreachable';
+                ? 'Concierge relay timed out'
+                : 'Concierge relay unreachable';
             }
           }
         }
 
-        // 3.7 Try FormSubmit whenever email has not yet been transmitted via primary API / Worker / Webhook / Web3Forms
+        // 3.7 Secondary Static Email Relay whenever email has not yet been transmitted
         if (!emailTransmitted) {
           const formSubmitEndpoint = window.CLINLO_FORMSUBMIT_ENDPOINT || 'https://formsubmit.co/ajax/ad836d6f96c84a24b0d704609a59adf1';
           try {
@@ -3405,7 +3403,7 @@
             formParams.set('name', name);
             formParams.set('phone', phone);
             if (email) {
-              // Only send valid email in 'email' field so FormSubmit Reply-To validation never rejects it
+              // Only send valid email in 'email' field so relay Reply-To validation never rejects it
               formParams.set('email', email);
             } else {
               formParams.set('contact_channel', 'WhatsApp / Phone Direct Concierge');
@@ -3416,7 +3414,6 @@
             formParams.set('original_price', `₹${originalPrice}`);
             formParams.set('consent_18_plus_terms_dpdp', 'ACCEPTED_2026-12-v1');
             formParams.set('partner_insurance_opt_in', partnerOptIn ? 'YES_OPT_IN' : 'NO_SKIPPED');
-            formParams.set('admin_target', 'admin@clinlo.com');
             formParams.set('timestamp', new Date().toISOString());
 
             const fsRes = await fetch(formSubmitEndpoint, {
@@ -3440,15 +3437,15 @@
             } else {
               const msg = fsData && fsData.message ? String(fsData.message) : `HTTP ${fsRes.status}`;
               if (msg.toLowerCase().includes('activat')) {
-                lastFailureReason = 'FormSubmit domain activation required — check admin@clinlo.com inbox for the Activate Form email, click Activate, then retry.';
+                lastFailureReason = 'Concierge form activation pending — please retry or email pavan@clinlo.com.';
               } else {
-                lastFailureReason = `FormSubmit rejected or inactive (${msg})`;
+                lastFailureReason = `Concierge relay rejected or inactive (${msg})`;
               }
             }
           } catch (fsErr) {
             lastFailureReason = fsErr && fsErr.name === 'AbortError'
-              ? 'FormSubmit relay timed out (25s)'
-              : 'FormSubmit relay unreachable';
+              ? 'Concierge relay timed out (25s)'
+              : 'Concierge relay unreachable';
           }
         }
 
@@ -3475,7 +3472,6 @@
           emailTransmitted: isVerifiedTransmitted,
           deliveryStatus,
           failureReason: effectiveFailureReason,
-          adminNotified: 'admin@clinlo.com',
           timestamp: new Date().toISOString()
         };
         try {
@@ -3502,7 +3498,7 @@ Please confirm onboarding schedule and founding membership reservation.`
         );
         const mailBtn = document.getElementById('btn-mail-dispatch');
         if (mailBtn) {
-          mailBtn.href = `mailto:admin@clinlo.com?subject=${mailSubject}&body=${mailBody}`;
+          mailBtn.href = `mailto:pavan@clinlo.com?subject=${mailSubject}&body=${mailBody}`;
         }
 
         const waText = encodeURIComponent(
@@ -3533,7 +3529,7 @@ Please confirm onboarding schedule and founding membership reservation.`
           if (iconEl) { iconEl.textContent = 'ℹ'; iconEl.style.color = '#d97706'; }
           if (titleEl) titleEl.textContent = isLocalHost ? 'Saved Locally — Email Pending' : 'Saved on Server — Email Pending';
           if (subtitleEl) {
-            subtitleEl.textContent = `Your pre-order was saved to the server ledger, but automatic email delivery to admin@clinlo.com is inactive (${effectiveFailureReason || 'SMTP/email relay not configured'}).`;
+            subtitleEl.textContent = `Your pre-order was saved, but automatic email notification is currently pending (${effectiveFailureReason || 'concierge relay inactive'}).`;
           }
           if (ticketEl) ticketEl.textContent = 'TICKET #' + confirmedTicket;
           if (fallbackActionsEl) fallbackActionsEl.style.display = 'block';
@@ -3543,7 +3539,7 @@ Please confirm onboarding schedule and founding membership reservation.`
           if (iconEl) { iconEl.textContent = '⚠'; iconEl.style.color = '#dc2626'; }
           if (titleEl) titleEl.textContent = 'Transmission Failed — Not Yet Received';
           if (subtitleEl) {
-            subtitleEl.textContent = `We could not deliver your pre-order to admin@clinlo.com (${effectiveFailureReason || 'remote relay unavailable'}). Your details are kept in this browser — please retry or send directly below:`;
+            subtitleEl.textContent = `We could not deliver your pre-order automatically (${effectiveFailureReason || 'concierge relay unavailable'}). Your details are kept in this browser — please retry or send directly below:`;
           }
           if (ticketEl) ticketEl.textContent = 'DRAFT #' + confirmedTicket + ' • NOT SENT';
           if (fallbackActionsEl) fallbackActionsEl.style.display = 'block';
@@ -3616,15 +3612,15 @@ Please confirm onboarding schedule and founding membership reservation.`
       return `"${s.replace(/"/g, '""')}"`;
     }
 
-    // Browser CSV Lead Exporter for Site Administrator
+    // Local browser draft CSV helper (no admin endpoint or credentials exposed)
     window.clinloExportLeads = function() {
       try {
         const stored = JSON.parse(localStorage.getItem('clinlo_leads') || localStorage.getItem('clinlo_preorders') || '[]');
         if (!stored.length) {
-          alert('No leads recorded in browser storage yet.');
+          alert('No drafts recorded in browser storage yet.');
           return;
         }
-        const headers = ['ticket', 'name', 'phone', 'email', 'plan', 'plan_name', 'plan_price', 'original_price', 'centralSynced', 'emailTransmitted', 'deliveryStatus', 'failureReason', 'adminNotified', 'timestamp'];
+        const headers = ['ticket', 'name', 'phone', 'email', 'plan', 'plan_name', 'plan_price', 'original_price', 'centralSynced', 'emailTransmitted', 'deliveryStatus', 'failureReason', 'timestamp'];
         const csvRows = [headers.join(',')];
         for (const l of stored) {
           const row = headers.map(h => sanitizeCsvCell(l[h] ?? ''));
@@ -3634,23 +3630,15 @@ Please confirm onboarding schedule and founding membership reservation.`
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
-        a.download = `clinlo_leads_${new Date().toISOString().slice(0, 10)}.csv`;
+        a.download = `clinlo_drafts_${new Date().toISOString().slice(0, 10)}.csv`;
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
         URL.revokeObjectURL(url);
       } catch (e) {
-        console.error('Lead export error:', e);
+        console.error('Draft export error:', e);
       }
     };
-
-    // Keyboard shortcut for administrator lead export (Ctrl+Shift+E)
-    window.addEventListener('keydown', (e) => {
-      if ((e.ctrlKey || e.metaKey) && e.shiftKey && (e.key === 'E' || e.key === 'e')) {
-        e.preventDefault();
-        window.clinloExportLeads();
-      }
-    });
 
     // -------------------------------------------------------------
     // AMBIENT AUDIO CONTROLLER (Synced Header, Hero & 3D Studio Mute Toggles)

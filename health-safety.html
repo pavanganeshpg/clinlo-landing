@@ -6,7 +6,22 @@
   <title>Health ATM Clinical Boundary &amp; Safety Interlocks — CLINLO / OSGYM</title>
   <meta name="description" content="Non-invasive vs diagnostic boundary, mandatory Pacemaker and Pregnancy BIA locks, unified SBP >= 160 or DBP >= 100 heavy-rig lockout, E-Stop dump, UV-C sanitization, and R&D de-identification.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://clinlo.com/health-safety.html">
+  <link rel="canonical" href="https://clinlo.com/health-safety">
+  <script>
+    (function(){
+      if (location.protocol !== 'http:' && location.protocol !== 'https:') return;
+      var p = location.pathname;
+      var clean = p.endsWith('/index.html')
+        ? (p.slice(0, -10) || '/')
+        : (p.endsWith('.html') ? (p.slice(0, -5) || '/') : null);
+      if (clean) {
+        clean = clean.replace(/^\/+/, '/');
+        if (clean !== p && window.history && window.history.replaceState) {
+          try { window.history.replaceState(null, '', clean + location.search + location.hash); } catch (e) {}
+        }
+      }
+    })();
+  </script>
   <link rel="icon" type="image/svg+xml" href="./branding/clinlo_emblem_exact_black.svg">
   <link rel="preload" href="./fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./fonts/UbuntuMono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -65,18 +80,18 @@
   <header class="site-header">
     <div class="container">
       <nav class="nav-bar" aria-label="Policy Navigation">
-        <a href="./index.html" class="nav-brand" aria-label="CLINLO Home">
+        <a href="./" class="nav-brand" aria-label="CLINLO Home">
           <img src="./branding/clinlo_logo_lockup_black.png" alt="CLINLO" width="124" height="30">
         </a>
         <ul class="nav-links">
-          <li><a href="./index.html">Home</a></li>
-          <li><a href="./about-contact.html">About &amp; Contact</a></li>
-          <li><a href="./pricing.html">Pricing &amp; GST</a></li>
-          <li><a href="./terms.html">Terms</a></li>
-          <li><a href="./privacy.html">Privacy &amp; DPDP</a></li>
-          <li><a href="./refund-policy.html">Refunds</a></li>
-          <li><a href="./shipping-delivery.html">Delivery</a></li>
-          <li><a href="./health-safety.html" class="active">Health Safety</a></li>
+          <li><a href="./">Home</a></li>
+          <li><a href="./about-contact">About &amp; Contact</a></li>
+          <li><a href="./pricing">Pricing &amp; Billing</a></li>
+          <li><a href="./terms">Terms</a></li>
+          <li><a href="./privacy">Privacy &amp; DPDP</a></li>
+          <li><a href="./refund-policy">Refunds</a></li>
+          <li><a href="./shipping-delivery">Delivery</a></li>
+          <li><a href="./health-safety" class="active">Health Safety</a></li>
         </ul>
       </nav>
     </div>
@@ -119,29 +134,29 @@
       <ul>
         <li><strong>Mechanical Emergency Stop (E-Stop):</strong> Accessible hardware E-Stop dumps blood-pressure cuff pneumatic pressure to <code>0 mmHg</code> within <strong>&lt; 350 ms</strong> and disconnects AC BIA excitation immediately.</li>
         <li><strong>Inter-User UV-C Sanitization:</strong> Footplates, handles, and cuff surfaces undergo a mandatory <strong>20-second UV-C cycle</strong> and wipe-down between consecutive users.</li>
-        <li><strong>3D Showcase vs. On-Site Scan:</strong> The interactive 3D anatomical showcase on <a href="./index.html">clinlo.com</a> is an educational software visualization only.</li>
+        <li><strong>3D Showcase vs. On-Site Scan:</strong> The interactive 3D anatomical showcase on <a href="./">clinlo.com</a> is an educational software visualization only.</li>
       </ul>
     </section>
 
     <section class="glass-card">
       <h2>3. Health Data Isolation &amp; Second Schedule R&amp;D Boundary</h2>
-      <p>Health ATM readings collected over isolated facility VLAN 30 are encrypted using <code>AES-256-GCM</code> and stored separately from marketing lists. When anonymized cohorts are used for internal wellness R&amp;D under <strong>DPDP Act s. 17(2)(b)</strong>, <strong>Rule 16</strong>, and the <strong>Second Schedule</strong>, all direct identifiers are stripped (<code>k &ge; 5</code> cohort thresholds) and results are <strong>never</strong> used to price, deny, or underwrite any individual.</p>
+      <p>Health ATM readings are encrypted at rest and in transit, and stored separately from marketing lists. When anonymized cohorts are used for internal wellness R&amp;D under <strong>DPDP Act s. 17(2)(b)</strong>, <strong>Rule 16</strong>, and the <strong>Second Schedule</strong>, all direct identifiers are stripped and results are <strong>never</strong> used to price, deny, or underwrite any individual.</p>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <ul class="footer-links">
-        <li><a href="./index.html">Home</a></li>
-        <li><a href="./about-contact.html">About &amp; Grievance Officer</a></li>
-        <li><a href="./pricing.html">Pricing &amp; GST</a></li>
-        <li><a href="./terms.html">Terms of Service</a></li>
-        <li><a href="./privacy.html">Privacy &amp; DPDP Rights</a></li>
-        <li><a href="./refund-policy.html">Refund &amp; Cancellation</a></li>
-        <li><a href="./shipping-delivery.html">Delivery &amp; Pickup</a></li>
-        <li><a href="./health-safety.html">Health ATM Safety</a></li>
+        <li><a href="./">Home</a></li>
+        <li><a href="./about-contact">About &amp; Grievance Officer</a></li>
+        <li><a href="./pricing">Pricing &amp; Billing</a></li>
+        <li><a href="./terms">Terms of Service</a></li>
+        <li><a href="./privacy">Privacy &amp; DPDP Rights</a></li>
+        <li><a href="./refund-policy">Refund &amp; Cancellation</a></li>
+        <li><a href="./shipping-delivery">Delivery &amp; Pickup</a></li>
+        <li><a href="./health-safety">Health ATM Safety</a></li>
       </ul>
-      <div class="footer-meta">&copy; 2026 CLINLO / OSGYM (PG VENTURES • Proprietor: Mood Pavan Ganesh Naik • UDYAM-AP-01-0150979 • 11-1-797, Aravinda Nagar Extension, Anantapur, Andhra Pradesh - 515001).</div>
+      <div class="footer-meta">&copy; 2026 CLINLO / OSGYM (PG VENTURES • Anantapur, Andhra Pradesh).</div>
     </div>
   </footer>
 </body>

@@ -6,7 +6,22 @@
   <title>Terms of Service &amp; Facility Rules — CLINLO / OSGYM</title>
   <meta name="description" content="Plain-language Terms of Service for CLINLO and OSGYM Anantapur: 18+ eligibility, PAR-Q risk waiver, non-diagnostic wellness disclaimer, liability caps preserving statutory rights, and dispute resolution.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://clinlo.com/terms.html">
+  <link rel="canonical" href="https://clinlo.com/terms">
+  <script>
+    (function(){
+      if (location.protocol !== 'http:' && location.protocol !== 'https:') return;
+      var p = location.pathname;
+      var clean = p.endsWith('/index.html')
+        ? (p.slice(0, -10) || '/')
+        : (p.endsWith('.html') ? (p.slice(0, -5) || '/') : null);
+      if (clean) {
+        clean = clean.replace(/^\/+/, '/');
+        if (clean !== p && window.history && window.history.replaceState) {
+          try { window.history.replaceState(null, '', clean + location.search + location.hash); } catch (e) {}
+        }
+      }
+    })();
+  </script>
   <link rel="icon" type="image/svg+xml" href="./branding/clinlo_emblem_exact_black.svg">
   <link rel="preload" href="./fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./fonts/UbuntuMono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -63,18 +78,18 @@
   <header class="site-header">
     <div class="container">
       <nav class="nav-bar" aria-label="Policy Navigation">
-        <a href="./index.html" class="nav-brand" aria-label="CLINLO Home">
+        <a href="./" class="nav-brand" aria-label="CLINLO Home">
           <img src="./branding/clinlo_logo_lockup_black.png" alt="CLINLO" width="124" height="30">
         </a>
         <ul class="nav-links">
-          <li><a href="./index.html">Home</a></li>
-          <li><a href="./about-contact.html">About &amp; Contact</a></li>
-          <li><a href="./pricing.html">Pricing &amp; GST</a></li>
-          <li><a href="./terms.html" class="active">Terms</a></li>
-          <li><a href="./privacy.html">Privacy &amp; DPDP</a></li>
-          <li><a href="./refund-policy.html">Refunds</a></li>
-          <li><a href="./shipping-delivery.html">Delivery</a></li>
-          <li><a href="./health-safety.html">Health Safety</a></li>
+          <li><a href="./">Home</a></li>
+          <li><a href="./about-contact">About &amp; Contact</a></li>
+          <li><a href="./pricing">Pricing &amp; Billing</a></li>
+          <li><a href="./terms" class="active">Terms</a></li>
+          <li><a href="./privacy">Privacy &amp; DPDP</a></li>
+          <li><a href="./refund-policy">Refunds</a></li>
+          <li><a href="./shipping-delivery">Delivery</a></li>
+          <li><a href="./health-safety">Health Safety</a></li>
         </ul>
       </nav>
     </div>
@@ -84,7 +99,7 @@
     <div class="doc-hero">
       <div class="eyebrow">Effective Version 2026-12-v1 • Governing Law: India</div>
       <h1>Terms of Service &amp; Facility Conduct</h1>
-      <p class="lead">Binding terms governing memberships, Health ATM non-invasive wellness scans, mobile/web portals, and marketplace purchases with <strong>PG VENTURES</strong> (Sole Proprietorship of Mood Pavan Ganesh Naik; MSME Reg. <code>UDYAM-AP-01-0150979</code>) operating as <strong>CLINLO</strong> &amp; <strong>OSGYM</strong>.</p>
+      <p class="lead">Binding terms governing memberships, Health ATM non-invasive wellness scans, mobile/web portals, and marketplace purchases with <strong>PG VENTURES</strong> operating as <strong>CLINLO</strong> &amp; <strong>OSGYM</strong>.</p>
       <div class="toc" aria-label="Section Jump Links">
         <a href="#sec-eligibility">1. 18+ Eligibility</a>
         <a href="#sec-conduct">2. Facility Conduct</a>
@@ -108,7 +123,7 @@
 
     <section class="glass-card" id="sec-eligibility">
       <h2>1. Contracting Entity &amp; 18+ Age Gate</h2>
-      <p>These Terms form a binding contract between you (&ldquo;<strong>Member</strong>&rdquo;) and <strong>PG VENTURES</strong> (Sole Proprietorship of Mood Pavan Ganesh Naik; <code>UDYAM-AP-01-0150979</code>), operating CLINLO and OSGYM at 11-1-797, Aravinda Nagar Extension, Anantapur, Andhra Pradesh - 515001 (&ldquo;<strong>CLINLO / OSGYM</strong>&rdquo;).</p>
+      <p>These Terms form a binding contract between you (&ldquo;<strong>Member</strong>&rdquo;) and <strong>PG VENTURES</strong>, operating CLINLO and OSGYM in Anantapur, Andhra Pradesh (&ldquo;<strong>CLINLO / OSGYM</strong>&rdquo;).</p>
       <p>Memberships, online pre-orders, Health ATM scans, and optional partner offers are strictly limited to individuals aged <strong>18 years or older</strong> competent to contract under Section 11 of the Indian Contract Act, 1872. Persons under 18 may not purchase plans or undergo Health ATM scans.</p>
     </section>
 
@@ -125,7 +140,7 @@
     <section class="glass-card" id="sec-parq">
       <h2>3. Physical Activity Readiness (PAR-Q) &amp; Voluntary Assumption of Risk</h2>
       <p>Strength and cardiovascular training carry inherent physical risks (muscle strain, joint sprain, exertion fatigue). Before initiating workouts or Health ATM scans, you confirm via the Physical Activity Readiness check (PAR-Q) that you have no undisclosed cardiac chest pain, dizziness, uncontrolled hypertension, recent surgery, or implanted electronic medical device (such as a pacemaker) unless cleared by a licensed physician.</p>
-      <p>You agree to comply with automated hardware locks, including our <strong>Pacemaker / Pregnancy BIA lock</strong> and unified <strong>Cardiovascular Safety Gate (SBP &ge; 160 mmHg or DBP &ge; 100 mmHg heavy-rig lockout)</strong> described in the <a href="./health-safety.html">Health &amp; Safety Policy</a>.</p>
+      <p>You agree to comply with automated hardware locks, including our <strong>Pacemaker / Pregnancy BIA lock</strong> and unified <strong>Cardiovascular Safety Gate (SBP &ge; 160 mmHg or DBP &ge; 100 mmHg heavy-rig lockout)</strong> described in the <a href="./health-safety">Health &amp; Safety Policy</a>.</p>
     </section>
 
     <section class="glass-card" id="sec-nondiag">
@@ -136,8 +151,8 @@
     <section class="glass-card" id="sec-store">
       <h2>5. In-App Marketplace, Third-Party Sellers &amp; Intellectual Property</h2>
       <ul>
-        <li><strong>Seller Marketplace:</strong> Sealed supplements and apparel offered by third-party vendors via the OSGYM store require vendor GSTIN, PAN, and FSSAI verification (for consumables). Order fulfillment rules (15-minute OTP desk pickup and 3–7 day courier delivery) appear in <a href="./shipping-delivery.html">Delivery &amp; Pickup</a>.</li>
-        <li><strong>Intellectual Property:</strong> Software code, 3D visual assets, UI designs, and CLINLO / OSGYM trademarks belong to <strong>PG VENTURES</strong> (Proprietor: Mood Pavan Ganesh Naik) and its licensors. Nothing grants a license to scrape, reverse-engineer, or redistribute platform content.</li>
+        <li><strong>Seller Marketplace:</strong> Sealed supplements and apparel offered by third-party vendors via the OSGYM store require vendor GSTIN, PAN, and FSSAI verification (for consumables). Order fulfillment rules (15-minute OTP desk pickup and 3–7 day courier delivery) appear in <a href="./shipping-delivery">Delivery &amp; Pickup</a>.</li>
+        <li><strong>Intellectual Property:</strong> Software code, 3D visual assets, UI designs, and CLINLO / OSGYM trademarks belong to <strong>PG VENTURES</strong> and its licensors. Nothing grants a license to scrape, reverse-engineer, or redistribute platform content.</li>
       </ul>
     </section>
 
@@ -151,29 +166,29 @@
         <li>Any non-excludable statutory consumer warranty or remedy under Indian law.</li>
       </ul>
       <p><strong>Calibrated Mutual Indemnity:</strong> You agree to indemnify <strong>PG VENTURES</strong> (CLINLO / OSGYM) against direct, documented third-party claims or physical equipment repair costs resulting solely from your intentional damage to OSGYM/Health ATM hardware, unauthorized commercial scraping of platform APIs, or fraudulent chargeback abuse — subject strictly to proof of actual loss under Section 73/74 of the Indian Contract Act, 1872 and without restricting any statutory defense or consumer right.</p>
-      <p><strong>Force Majeure:</strong> Neither party is liable for delays caused by government lockdowns, power/utility failures, severe weather, or events beyond reasonable control; extended facility closures exceeding 15 consecutive days trigger automatic pro-rata validity extension or cash refund under the <a href="./refund-policy.html">Refund Policy</a>.</p>
+      <p><strong>Force Majeure:</strong> Neither party is liable for delays caused by government lockdowns, power/utility failures, severe weather, or events beyond reasonable control; extended facility closures exceeding 15 consecutive days trigger automatic pro-rata validity extension or cash refund under the <a href="./refund-policy">Refund Policy</a>.</p>
     </section>
 
     <section class="glass-card" id="sec-law">
       <h2>7. Amendments, Governing Law &amp; Dispute Resolution</h2>
       <p><strong>Material Amendments (No Silent Traps):</strong> We will notify active members by email/in-app notice at least <strong>15 days</strong> prior to material updates to these Terms. Continued consent is never used to retroactively alter accrued refund or privacy rights.</p>
-      <p><strong>Governing Law &amp; Forum (Preserving Consumer Commissions):</strong> These Terms are governed by the laws of the <strong>Republic of India</strong>. Subject to mandatory statutory jurisdiction, civil courts at <strong>Anantapur, Andhra Pradesh</strong> shall have territorial jurisdiction. In compliance with <em>Emaar MGF Land Ltd. v. Aftab Singh</em> (2019) 12 SCC 751 and the Consumer Protection Act, 2019, <strong>nothing in these Terms waives, bars, or restricts your statutory right to seek relief before a District, State, or National Consumer Disputes Redressal Commission</strong>, nor your rights before the Data Protection Board of India after exhausting our <a href="./about-contact.html#grievance-officer">Grievance Officer</a> process.</p>
+      <p><strong>Governing Law &amp; Forum (Preserving Consumer Commissions):</strong> These Terms are governed by the laws of the <strong>Republic of India</strong>. Subject to mandatory statutory jurisdiction, civil courts at <strong>Anantapur, Andhra Pradesh</strong> shall have territorial jurisdiction. In compliance with <em>Emaar MGF Land Ltd. v. Aftab Singh</em> (2019) 12 SCC 751 and the Consumer Protection Act, 2019, <strong>nothing in these Terms waives, bars, or restricts your statutory right to seek relief before a District, State, or National Consumer Disputes Redressal Commission</strong>, nor your rights before the Data Protection Board of India after exhausting our <a href="./about-contact#grievance-officer">Grievance Officer</a> process.</p>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <ul class="footer-links">
-        <li><a href="./index.html">Home</a></li>
-        <li><a href="./about-contact.html">About &amp; Grievance Officer</a></li>
-        <li><a href="./pricing.html">Pricing &amp; GST</a></li>
-        <li><a href="./terms.html">Terms of Service</a></li>
-        <li><a href="./privacy.html">Privacy &amp; DPDP Rights</a></li>
-        <li><a href="./refund-policy.html">Refund &amp; Cancellation</a></li>
-        <li><a href="./shipping-delivery.html">Delivery &amp; Pickup</a></li>
-        <li><a href="./health-safety.html">Health ATM Safety</a></li>
+        <li><a href="./">Home</a></li>
+        <li><a href="./about-contact">About &amp; Grievance Officer</a></li>
+        <li><a href="./pricing">Pricing &amp; Billing</a></li>
+        <li><a href="./terms">Terms of Service</a></li>
+        <li><a href="./privacy">Privacy &amp; DPDP Rights</a></li>
+        <li><a href="./refund-policy">Refund &amp; Cancellation</a></li>
+        <li><a href="./shipping-delivery">Delivery &amp; Pickup</a></li>
+        <li><a href="./health-safety">Health ATM Safety</a></li>
       </ul>
-      <div class="footer-meta">&copy; 2026 CLINLO / OSGYM (PG VENTURES • Proprietor: Mood Pavan Ganesh Naik • UDYAM-AP-01-0150979 • 11-1-797, Aravinda Nagar Extension, Anantapur, Andhra Pradesh - 515001).</div>
+      <div class="footer-meta">&copy; 2026 CLINLO / OSGYM (PG VENTURES • Anantapur, Andhra Pradesh).</div>
     </div>
   </footer>
 </body>

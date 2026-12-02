@@ -3,10 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <title>Membership Pricing, Guest Scans &amp; GST Disclosures — CLINLO / OSGYM</title>
-  <meta name="description" content="Transparent INR pricing for CLINLO / OSGYM memberships, Health ATM guest scans, 5% SAC 999723 GST rules, Cashfree primary & Razorpay backup rails, and UPI AutoPay limits.">
+  <title>Membership Pricing, Guest Scans &amp; Billing Transparency — CLINLO / OSGYM</title>
+  <meta name="description" content="Transparent INR pricing for CLINLO / OSGYM memberships, Health ATM guest scans, final inclusive billing rules, and RBI-compliant UPI AutoPay limits.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://clinlo.com/pricing.html">
+  <link rel="canonical" href="https://clinlo.com/pricing">
+  <script>
+    (function(){
+      if (location.protocol !== 'http:' && location.protocol !== 'https:') return;
+      var p = location.pathname;
+      var clean = p.endsWith('/index.html')
+        ? (p.slice(0, -10) || '/')
+        : (p.endsWith('.html') ? (p.slice(0, -5) || '/') : null);
+      if (clean) {
+        clean = clean.replace(/^\/+/, '/');
+        if (clean !== p && window.history && window.history.replaceState) {
+          try { window.history.replaceState(null, '', clean + location.search + location.hash); } catch (e) {}
+        }
+      }
+    })();
+  </script>
   <link rel="icon" type="image/svg+xml" href="./branding/clinlo_emblem_exact_black.svg">
   <link rel="preload" href="./fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./fonts/UbuntuMono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -80,18 +95,18 @@
   <header class="site-header">
     <div class="container">
       <nav class="nav-bar" aria-label="Policy Navigation">
-        <a href="./index.html" class="nav-brand" aria-label="CLINLO Home">
+        <a href="./" class="nav-brand" aria-label="CLINLO Home">
           <img src="./branding/clinlo_logo_lockup_black.png" alt="CLINLO" width="124" height="30">
         </a>
         <ul class="nav-links">
-          <li><a href="./index.html">Home</a></li>
-          <li><a href="./about-contact.html">About &amp; Contact</a></li>
-          <li><a href="./pricing.html" class="active">Pricing &amp; GST</a></li>
-          <li><a href="./terms.html">Terms</a></li>
-          <li><a href="./privacy.html">Privacy &amp; DPDP</a></li>
-          <li><a href="./refund-policy.html">Refunds</a></li>
-          <li><a href="./shipping-delivery.html">Delivery</a></li>
-          <li><a href="./health-safety.html">Health Safety</a></li>
+          <li><a href="./">Home</a></li>
+          <li><a href="./about-contact">About &amp; Contact</a></li>
+          <li><a href="./pricing" class="active">Pricing &amp; Billing</a></li>
+          <li><a href="./terms">Terms</a></li>
+          <li><a href="./privacy">Privacy &amp; DPDP</a></li>
+          <li><a href="./refund-policy">Refunds</a></li>
+          <li><a href="./shipping-delivery">Delivery</a></li>
+          <li><a href="./health-safety">Health Safety</a></li>
         </ul>
       </nav>
     </div>
@@ -99,17 +114,17 @@
 
   <main class="container">
     <div class="doc-hero">
-      <div class="eyebrow">INR Catalog • SAC 999723 • RBI UPI AutoPay Cap</div>
-      <h1>Transparent Pricing, GST &amp; Payment Rails</h1>
-      <p class="lead">Authoritative server-verified INR membership rates, walk-in Health ATM scan fees, Fuel Bar &amp; store pricing bands, 5% SAC <code>999723</code> GST treatment, and gateway payment rail availability.</p>
+      <div class="eyebrow">INR Catalog • Final Payable Pricing • RBI UPI AutoPay Cap</div>
+      <h1>Transparent Pricing &amp; Payment Options</h1>
+      <p class="lead">Authoritative INR membership rates, walk-in Health ATM scan fees, Fuel Bar &amp; store pricing bands, transparent billing, and supported payment methods.</p>
     </div>
 
     <section class="glass-card summary-card">
       <h2>Summary at a Glance</h2>
       <ul>
-        <li><strong>Zero Drip Pricing:</strong> All listed membership prices (<strong>₹1,999 – ₹13,999</strong>) are final consumer amounts (initially exempt under the ₹20 Lakh turnover threshold; once GST-registered, inclusive of <strong>5% GST w/o ITC under SAC 999723</strong> per Notification No. 15/2025–CT(R)).</li>
-        <li><strong>Under RBI ₹15,000 AutoPay Cap:</strong> Every membership tier (even stressed +5% = ₹14,698.95) sits below RBI's ₹15,000 AFA-free UPI AutoPay ceiling.</li>
-        <li><strong>Payment Gateways:</strong> Primary via <strong>Cashfree</strong> (UPI, Cards, Net Banking; UPI AutoPay subject to written pricing confirmation), backup redundancy via <strong>Razorpay</strong>. <strong>Card Recurring Mandates</strong> are marked <em>Evaluate Separately</em> and disabled.</li>
+        <li><strong>Zero Drip Pricing:</strong> All listed membership prices (<strong>₹1,999 – ₹13,999</strong>) are final payable amounts in INR with zero hidden fees (applicable taxes, if registered, are included within listed prices).</li>
+        <li><strong>Under RBI ₹15,000 AutoPay Cap:</strong> Every membership tier sits comfortably below RBI's ₹15,000 AFA-free UPI AutoPay ceiling.</li>
+        <li><strong>Payment Methods:</strong> Processed via <strong>authorized RBI-regulated payment aggregators</strong> (UPI, Credit &amp; Debit Cards, Net Banking; UPI AutoPay on eligible recurring plans). <strong>Card Recurring Mandates</strong> are currently unavailable.</li>
       </ul>
     </section>
 
@@ -123,7 +138,7 @@
             <div style="margin:0.5rem 0;"><span class="tier-strike">₹3,999</span><span class="tier-price">₹1,999</span></div>
             <p class="tier-meta">Full gym access, 1x 3D biometric mapping &amp; cardio-pulmonary scan. Pause quota: <strong>0 days</strong>.</p>
           </div>
-          <a href="./index.html#waitlist" class="btn-cta">Reserve Monthly</a>
+          <a href="./#waitlist" class="btn-cta">Reserve Monthly</a>
         </div>
         <div class="tier-box">
           <div>
@@ -132,7 +147,7 @@
             <div style="margin:0.5rem 0;"><span class="tier-strike">₹11,999</span><span class="tier-price">₹5,999</span></div>
             <p class="tier-meta">Full gym access, 2x longitudinal scans &amp; concierge onboarding. Pause quota: <strong>10 days</strong>.</p>
           </div>
-          <a href="./index.html#waitlist" class="btn-cta">Reserve Quarterly</a>
+          <a href="./#waitlist" class="btn-cta">Reserve Quarterly</a>
         </div>
         <div class="tier-box featured">
           <div>
@@ -141,7 +156,7 @@
             <div style="margin:0.5rem 0;"><span class="tier-strike">₹23,999</span><span class="tier-price">₹8,999</span></div>
             <p class="tier-meta">Unlimited non-invasive biometric scans, monthly trainer review &amp; priority slots. Pause quota: <strong>20 days</strong>.</p>
           </div>
-          <a href="./index.html#waitlist" class="btn-cta">Reserve Half Yearly</a>
+          <a href="./#waitlist" class="btn-cta">Reserve Half Yearly</a>
         </div>
         <div class="tier-box">
           <div>
@@ -150,7 +165,7 @@
             <div style="margin:0.5rem 0;"><span class="tier-strike">₹34,999</span><span class="tier-price">₹13,999</span></div>
             <p class="tier-meta">Longitudinal mapping, quarterly comprehensive non-invasive panels &amp; 4 guest passes/quarter. Pause quota: <strong>45 days</strong>.</p>
           </div>
-          <a href="./index.html#waitlist" class="btn-cta">Reserve Annual VIP</a>
+          <a href="./#waitlist" class="btn-cta">Reserve Annual VIP</a>
         </div>
       </div>
     </section>
@@ -160,52 +175,52 @@
       <div class="table-wrap">
         <table>
           <thead>
-            <tr><th>Offering</th><th>Price (INR)</th><th>Scope &amp; Fulfillment</th><th>Tax / HSN / SAC</th></tr>
+            <tr><th>Offering</th><th>Price (INR)</th><th>Scope &amp; Fulfillment</th><th>Pricing Basis</th></tr>
           </thead>
           <tbody>
-            <tr><td><strong>Guest 10-Vital Non-Invasive Scan</strong></td><td><strong>₹199</strong></td><td>Height, Weight, BMI, BP (SBP/DBP/MAP), Pulse, SpO2, IR Temp, Basic Body Fat &amp; BMR</td><td>SAC <code>999723</code></td></tr>
-            <tr><td><strong>Guest Vitals + 8-Electrode BIA Scan</strong></td><td><strong>₹349</strong></td><td>Full non-invasive vitals + segmental muscle mass, visceral fat rating &amp; water balance</td><td>SAC <code>999723</code></td></tr>
-            <tr><td><strong>Guest Comprehensive Wellness Panel</strong></td><td><strong>₹499</strong></td><td>Full non-invasive biometric profile + longitudinal PDF report &amp; TDEE guidance</td><td>SAC <code>999723</code></td></tr>
-            <tr><td><strong>OSGYM Fuel Bar &amp; Recovery Shakes</strong></td><td>₹90 – ₹280</td><td>Prepared whey shakes, electrolytes, cold brew &amp; healthy snacks (counter pickup)</td><td>Applicable Food GST / Non-GST</td></tr>
-            <tr><td><strong>In-App Member Store &amp; Apparel</strong></td><td>₹499 – ₹6,499</td><td>Sealed lab-tested supplements (FSSAI/batch displayed) &amp; gym gear; 15-min OTP pickup or courier</td><td>MRP-inclusive GST by SKU</td></tr>
+            <tr><td><strong>Guest 10-Vital Non-Invasive Scan</strong></td><td><strong>₹199</strong></td><td>Height, Weight, BMI, BP (SBP/DBP/MAP), Pulse, SpO2, IR Temp, Basic Body Fat &amp; BMR</td><td>Final Inclusive INR</td></tr>
+            <tr><td><strong>Guest Vitals + 8-Electrode BIA Scan</strong></td><td><strong>₹349</strong></td><td>Full non-invasive vitals + segmental muscle mass, visceral fat rating &amp; water balance</td><td>Final Inclusive INR</td></tr>
+            <tr><td><strong>Guest Comprehensive Wellness Panel</strong></td><td><strong>₹499</strong></td><td>Full non-invasive biometric profile + longitudinal PDF report &amp; TDEE guidance</td><td>Final Inclusive INR</td></tr>
+            <tr><td><strong>OSGYM Fuel Bar &amp; Recovery Shakes</strong></td><td>₹90 – ₹280</td><td>Prepared whey shakes, electrolytes, cold brew &amp; healthy snacks (counter pickup)</td><td>Final Counter Price</td></tr>
+            <tr><td><strong>In-App Member Store &amp; Apparel</strong></td><td>₹499 – ₹6,499</td><td>Sealed lab-tested supplements (FSSAI/batch displayed) &amp; gym gear; 15-min OTP pickup or courier</td><td>MRP-Inclusive INR</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <section class="glass-card">
-      <h2>3. Payment Methods &amp; Gateway Governance</h2>
+      <h2>3. Supported Payment Methods &amp; Billing Transparency</h2>
       <div class="table-wrap">
         <table>
           <thead>
-            <tr><th>Payment Method</th><th>Primary Provider</th><th>Backup Provider</th><th>Availability &amp; Terms</th></tr>
+            <tr><th>Payment Method</th><th>Processing Rail</th><th>Availability &amp; Terms</th></tr>
           </thead>
           <tbody>
-            <tr><td><strong>UPI One-Time (Intent / QR / Collect)</strong></td><td>Cashfree (PG <code>2025-01-01</code>)</td><td>Razorpay</td><td><span class="badge-active">Active Post-KYB</span></td></tr>
-            <tr><td><strong>Credit &amp; Debit Cards (One-Time)</strong></td><td>Cashfree (PG <code>2025-01-01</code>)</td><td>Razorpay</td><td><span class="badge-active">Active Post-KYB</span></td></tr>
-            <tr><td><strong>Net Banking</strong></td><td>Cashfree (PG <code>2025-01-01</code>)</td><td>Razorpay</td><td><span class="badge-active">Active Post-KYB</span></td></tr>
-            <tr><td><strong>Automatic UPI Renewals (UPI AutoPay)</strong></td><td>Cashfree (Sub <code>2026-01-01</code>)</td><td>Razorpay</td><td><span class="badge-muted">Subject to Written Pricing</span> • RBI ₹15,000 cap &amp; 24h Pre-Debit Notice enforced</td></tr>
-            <tr><td><strong>Card Recurring Mandates</strong></td><td>—</td><td>—</td><td><span class="badge-muted">Evaluate Separately (Disabled)</span></td></tr>
+            <tr><td><strong>UPI One-Time (Intent / QR / Collect)</strong></td><td>Authorized RBI-Regulated Payment Aggregators</td><td><span class="badge-active">Supported</span></td></tr>
+            <tr><td><strong>Credit &amp; Debit Cards (One-Time)</strong></td><td>Authorized RBI-Regulated Payment Aggregators</td><td><span class="badge-active">Supported</span></td></tr>
+            <tr><td><strong>Net Banking</strong></td><td>Authorized RBI-Regulated Payment Aggregators</td><td><span class="badge-active">Supported</span></td></tr>
+            <tr><td><strong>Automatic UPI Renewals (UPI AutoPay)</strong></td><td>Authorized RBI-Regulated Payment Aggregators</td><td><span class="badge-muted">Mandate Enabled Tiers</span> • RBI ₹15,000 cap &amp; 24h Pre-Debit Notice enforced</td></tr>
+            <tr><td><strong>Card Recurring Mandates</strong></td><td>—</td><td><span class="badge-muted">Currently Unavailable</span></td></tr>
           </tbody>
         </table>
       </div>
-      <p style="margin-top:0.85rem;"><strong>GST Disclosure:</strong> Under Notification No. 15/2025–Central Tax (Rate) effective 22 September 2025, fitness and physical well-being services under <code>SAC 999723</code> attract mandatory <strong>5% GST without Input Tax Credit (ITC)</strong> (2.5% CGST + 2.5% SGST). PG VENTURES (CLINLO / OSGYM) currently operates as <strong>GST Exempted (Micro Enterprise under <code>UDYAM-AP-01-0150979</code>; aggregate turnover below ₹20,00,000 threshold per CGST Act s. 22; 5% GST without ITC under SAC 999723 applicable upon GST registration)</strong> without charging extra GST over advertised prices. See our <a href="./refund-policy.html">Refund &amp; Cancellation Policy</a> for 24-hour unused cooling-off refunds (5–7 business days to original source) and Pause quotas.</p>
+      <p style="margin-top:0.85rem;"><strong>Pricing &amp; Tax Transparency:</strong> All listed prices are final payable amounts in INR with zero hidden fees (applicable taxes, if registered, are included within listed prices). See our <a href="./refund-policy">Refund &amp; Cancellation Policy</a> for 24-hour unused cooling-off refunds (5–7 business days to original source) and Pause quotas.</p>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <ul class="footer-links">
-        <li><a href="./index.html">Home</a></li>
-        <li><a href="./about-contact.html">About &amp; Grievance Officer</a></li>
-        <li><a href="./pricing.html">Pricing &amp; GST</a></li>
-        <li><a href="./terms.html">Terms of Service</a></li>
-        <li><a href="./privacy.html">Privacy &amp; DPDP Rights</a></li>
-        <li><a href="./refund-policy.html">Refund &amp; Cancellation</a></li>
-        <li><a href="./shipping-delivery.html">Delivery &amp; Pickup</a></li>
-        <li><a href="./health-safety.html">Health ATM Safety</a></li>
+        <li><a href="./">Home</a></li>
+        <li><a href="./about-contact">About &amp; Grievance Officer</a></li>
+        <li><a href="./pricing">Pricing &amp; Billing</a></li>
+        <li><a href="./terms">Terms of Service</a></li>
+        <li><a href="./privacy">Privacy &amp; DPDP Rights</a></li>
+        <li><a href="./refund-policy">Refund &amp; Cancellation</a></li>
+        <li><a href="./shipping-delivery">Delivery &amp; Pickup</a></li>
+        <li><a href="./health-safety">Health ATM Safety</a></li>
       </ul>
-      <div class="footer-meta">&copy; 2026 CLINLO / OSGYM (PG VENTURES • Proprietor: Mood Pavan Ganesh Naik • UDYAM-AP-01-0150979 • 11-1-797, Aravinda Nagar Extension, Anantapur, Andhra Pradesh - 515001). All amounts in INR.</div>
+      <div class="footer-meta">&copy; 2026 CLINLO / OSGYM (PG VENTURES • Anantapur, Andhra Pradesh). All amounts in INR.</div>
     </div>
   </footer>
 </body>

@@ -6,7 +6,22 @@
   <title>Refund, Pause &amp; AutoPay Cancellation Policy — CLINLO / OSGYM</title>
   <meta name="description" content="24-hour unused cooling-off 100% refund (5-7 business days bank reflection), membership pause/freeze days, self-serve 24h pre-debit UPI AutoPay cancellation, and statutory safety valves.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://clinlo.com/refund-policy.html">
+  <link rel="canonical" href="https://clinlo.com/refund-policy">
+  <script>
+    (function(){
+      if (location.protocol !== 'http:' && location.protocol !== 'https:') return;
+      var p = location.pathname;
+      var clean = p.endsWith('/index.html')
+        ? (p.slice(0, -10) || '/')
+        : (p.endsWith('.html') ? (p.slice(0, -5) || '/') : null);
+      if (clean) {
+        clean = clean.replace(/^\/+/, '/');
+        if (clean !== p && window.history && window.history.replaceState) {
+          try { window.history.replaceState(null, '', clean + location.search + location.hash); } catch (e) {}
+        }
+      }
+    })();
+  </script>
   <link rel="icon" type="image/svg+xml" href="./branding/clinlo_emblem_exact_black.svg">
   <link rel="preload" href="./fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./fonts/UbuntuMono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -69,18 +84,18 @@
   <header class="site-header">
     <div class="container">
       <nav class="nav-bar" aria-label="Policy Navigation">
-        <a href="./index.html" class="nav-brand" aria-label="CLINLO Home">
+        <a href="./" class="nav-brand" aria-label="CLINLO Home">
           <img src="./branding/clinlo_logo_lockup_black.png" alt="CLINLO" width="124" height="30">
         </a>
         <ul class="nav-links">
-          <li><a href="./index.html">Home</a></li>
-          <li><a href="./about-contact.html">About &amp; Contact</a></li>
-          <li><a href="./pricing.html">Pricing &amp; GST</a></li>
-          <li><a href="./terms.html">Terms</a></li>
-          <li><a href="./privacy.html">Privacy &amp; DPDP</a></li>
-          <li><a href="./refund-policy.html" class="active">Refunds</a></li>
-          <li><a href="./shipping-delivery.html">Delivery</a></li>
-          <li><a href="./health-safety.html">Health Safety</a></li>
+          <li><a href="./">Home</a></li>
+          <li><a href="./about-contact">About &amp; Contact</a></li>
+          <li><a href="./pricing">Pricing &amp; Billing</a></li>
+          <li><a href="./terms">Terms</a></li>
+          <li><a href="./privacy">Privacy &amp; DPDP</a></li>
+          <li><a href="./refund-policy" class="active">Refunds</a></li>
+          <li><a href="./shipping-delivery">Delivery</a></li>
+          <li><a href="./health-safety">Health Safety</a></li>
         </ul>
       </nav>
     </div>
@@ -102,7 +117,7 @@
         </div>
         <div class="kpi">
           <div class="kpi-num">5–7 Biz Days</div>
-          <div class="kpi-desc">Approved refunds credit back exclusively to the <strong>original payment source</strong> (<code>STANDARD</code> gateway rail).</div>
+          <div class="kpi-desc">Approved refunds credit back exclusively to the <strong>original payment source</strong>.</div>
         </div>
         <div class="kpi">
           <div class="kpi-num">10 / 20 / 45d</div>
@@ -115,7 +130,7 @@
       <h2>1. 24-Hour Unused Cooling-Off Refund &amp; Settlement Timeline</h2>
       <ul>
         <li><strong>Eligibility:</strong> You receive a <strong>100% full refund</strong> of the membership price if you submit a cancellation request within <strong>24 hours</strong> of payment capture <em>and</em> you have <strong>not</strong> utilized the membership (zero facility turnstile check-in, zero Health ATM scan activation, and zero Personal Training session booking).</li>
-        <li><strong>Original Payment Source Only:</strong> All approved refunds are routed back strictly to the original UPI ID, Card, or Net Banking account via Cashfree / Razorpay <code>STANDARD</code> settlement rails — never in cash.</li>
+        <li><strong>Original Payment Source Only:</strong> All approved refunds are routed back strictly to the original UPI ID, Card, or Net Banking account via authorized payment gateway settlement rails — never in cash.</li>
         <li><strong>5–7 Business Days Reflection:</strong> Once initiated by our system, banks, UPI apps, and card issuers typically reflect the credit within <strong>5–7 business days</strong>.</li>
       </ul>
     </section>
@@ -157,23 +172,23 @@
         <li><strong>Permanent Relocation (&gt; 25 km):</strong> Verified residential/employment address proof establishing permanent relocation more than 25 km outside Anantapur municipal limits.</li>
         <li><strong>Extended Facility Closure (&gt; 15 consecutive days):</strong> If the OSGYM Anantapur facility remains non-operational for more than 15 consecutive days, members choose between automatic full validity extension or a pro-rata cash refund.</li>
       </ul>
-      <p>To submit a refund or safety-valve request, email <a href="mailto:pavan@clinlo.com?subject=%5BREFUND%20REQUEST%5D">pavan@clinlo.com</a> (or <a href="mailto:admin@clinlo.com?subject=%5BREFUND%20REQUEST%5D">admin@clinlo.com</a>) or call/WhatsApp <a href="tel:+918341509962">+91 8341509962</a> with your Order/Ticket ID and supporting documentation, or escalate via our <a href="./about-contact.html#grievance-officer">Grievance Officer</a> (48h ack / 30d resolution).</p>
+      <p>To submit a refund or safety-valve request, email <a href="mailto:pavan@clinlo.com?subject=%5BREFUND%20REQUEST%5D">pavan@clinlo.com</a> or call/WhatsApp <a href="tel:+918341509962">+91 8341509962</a> with your Order/Ticket ID and supporting documentation, or escalate via our <a href="./about-contact#grievance-officer">Grievance Officer</a> (48h ack / 30d resolution).</p>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <ul class="footer-links">
-        <li><a href="./index.html">Home</a></li>
-        <li><a href="./about-contact.html">About &amp; Grievance Officer</a></li>
-        <li><a href="./pricing.html">Pricing &amp; GST</a></li>
-        <li><a href="./terms.html">Terms of Service</a></li>
-        <li><a href="./privacy.html">Privacy &amp; DPDP Rights</a></li>
-        <li><a href="./refund-policy.html">Refund &amp; Cancellation</a></li>
-        <li><a href="./shipping-delivery.html">Delivery &amp; Pickup</a></li>
-        <li><a href="./health-safety.html">Health ATM Safety</a></li>
+        <li><a href="./">Home</a></li>
+        <li><a href="./about-contact">About &amp; Grievance Officer</a></li>
+        <li><a href="./pricing">Pricing &amp; Billing</a></li>
+        <li><a href="./terms">Terms of Service</a></li>
+        <li><a href="./privacy">Privacy &amp; DPDP Rights</a></li>
+        <li><a href="./refund-policy">Refund &amp; Cancellation</a></li>
+        <li><a href="./shipping-delivery">Delivery &amp; Pickup</a></li>
+        <li><a href="./health-safety">Health ATM Safety</a></li>
       </ul>
-      <div class="footer-meta">&copy; 2026 CLINLO / OSGYM (PG VENTURES • Proprietor: Mood Pavan Ganesh Naik • UDYAM-AP-01-0150979 • 11-1-797, Aravinda Nagar Extension, Anantapur, Andhra Pradesh - 515001).</div>
+      <div class="footer-meta">&copy; 2026 CLINLO / OSGYM (PG VENTURES • Anantapur, Andhra Pradesh).</div>
     </div>
   </footer>
 </body>

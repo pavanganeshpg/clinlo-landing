@@ -8,7 +8,7 @@ This repository contains the ultra-optimized, high-fidelity static landing page 
 ### Features & Architecture
 - **Interactive 3D Biometric Studio**: Real-time WebGL rendering with Three.js, Draco mesh compression, subsurface scattering, dynamic male/female anatomy switching, and anatomical organ mapping.
 - **Pure Static Hosting**: Zero server-side build step required; runs 100% out of the box on GitHub Pages, Cloudflare Pages, Vercel, or any static CDN.
-- **Pre-Order & Membership Lead Engine**: Captures user pre-orders with instant ticket generation (`#CLINLO-XXXX`) and dispatches leads directly to `admin@clinlo.com` via serverless FormSubmit AJAX + local backup.
+- **Pre-Order & Membership Lead Engine**: Captures user pre-orders with instant ticket generation (`#CLINLO-XXXX`) and dispatches reservations via serverless concierge relay + local backup.
 - **Triple Audio Sync**: Real-time synchronized mute/unmute state across Header, Hero CTA, and 3D Studio canvas buttons.
 - **100% Mobile & Retina Optimized**: Native touch handling, responsive split-grid layouts, and ultra-fluid 60+ FPS performance.
 
@@ -43,6 +43,5 @@ This repository contains the ultra-optimized, high-fidelity static landing page 
      - Target: `<YOUR-GITHUB-USERNAME>.github.io`
 
 4. **Activate Email Receiving for Pre-Orders**:
-   - The first time a test pre-order is submitted on `clinlo.com`, FormSubmit sends a one-time verification email to `admin@clinlo.com`.
-   - Click **"Activate Form"** in the email.
-   - From that moment onward, all customer pre-order leads will be delivered instantly to `admin@clinlo.com`!
+   - Configure your waitlist API or serverless relay credentials in your deployment environment so new membership pre-orders route directly to your designated concierge inbox.
+   - Verify delivery in a staging test before pointing production traffic.
