@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>Delivery, Digital Activation &amp; Front-Desk Pickup — CLINLO / OSGYM</title>
+  <meta name="description" content="Instant digital QR membership provisioning, Anantapur physical gym & Health ATM facility delivery, 15-minute front-desk OTP pickup, and optional 3-7 business day courier SLAs.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://clinlo.com/shipping-delivery.html">
+  <link rel="icon" type="image/svg+xml" href="./branding/clinlo_emblem_exact_black.svg">
+  <link rel="preload" href="./fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/UbuntuMono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    :root {
+      --cyan-50: #f0f9ff; --cyan-600: #0284c7; --cyan-700: #0369a1;
+      --slate-200: #e2e8f0; --slate-500: #64748b; --slate-600: #475569; --slate-700: #334155; --slate-900: #0f172a;
+      --obsidian-950: #09122c;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      --font-mono: 'Ubuntu Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --radius-md: 16px; --radius-lg: 22px; --radius-pill: 9999px;
+    }
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 300 800; font-display: swap; src: url('./fonts/PlusJakartaSans-latin.woff2') format('woff2'); }
+    @font-face { font-family: 'Ubuntu Mono'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('./fonts/UbuntuMono-400-latin.woff2') format('woff2'); }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-size: 16px; background: #f6fafd; -webkit-font-smoothing: antialiased; }
+    body { font-family: var(--font-sans); background: #f6fafd; color: var(--slate-900); line-height: 1.65; overflow-x: hidden; min-height: 100vh; }
+    .bg-grid {
+      position: fixed; inset: 0; pointer-events: none; z-index: 0; background-color: #f6fafd;
+      background-image: linear-gradient(to right, rgba(203, 213, 225, 0.16) 1px, transparent 1px), linear-gradient(to bottom, rgba(203, 213, 225, 0.16) 1px, transparent 1px),
+        radial-gradient(ellipse 90% 60% at 50% -10%, rgba(224, 242, 254, 0.85) 0%, rgba(237, 233, 254, 0.4) 45%, transparent 75%);
+      background-size: 64px 64px, 64px 64px, 100% 100%;
+    }
+    :focus-visible { outline: 2px solid var(--cyan-600); outline-offset: 3px; }
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; position: relative; z-index: 1; }
+    header.site-header { position: sticky; top: 0; z-index: 50; padding: 0.9rem 0; background: rgba(246, 250, 253, 0.86); backdrop-filter: blur(18px); border-bottom: 1px solid rgba(203, 213, 225, 0.45); }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .nav-brand img { height: 30px; width: auto; display: block; }
+    .nav-links { display: flex; flex-direction: row; align-items: center; gap: 0.35rem; list-style: none; flex-wrap: wrap; padding-left: 0; }
+    .nav-links a { text-decoration: none; color: var(--slate-700); font-size: 0.85rem; font-weight: 600; padding: 0.4rem 0.78rem; border-radius: var(--radius-pill); transition: background 0.2s, color 0.2s; white-space: nowrap; }
+    .nav-links a:hover, .nav-links a.active { background: #ffffff; color: var(--cyan-700); box-shadow: 0 2px 10px rgba(14, 165, 233, 0.12); }
+    main { padding: 2.5rem 0 4rem; }
+    .doc-hero { margin-bottom: 2rem; }
+    .eyebrow { display: inline-flex; font-family: var(--font-mono); font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--cyan-700); background: rgba(255, 255, 255, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); padding: 0.35rem 0.9rem; border-radius: var(--radius-pill); margin-bottom: 0.9rem; }
+    h1 { font-size: clamp(1.85rem, 4vw, 2.75rem); font-weight: 800; letter-spacing: -0.03em; color: var(--obsidian-950); line-height: 1.15; margin-bottom: 0.75rem; }
+    .lead { font-size: 1.05rem; color: var(--slate-600); max-width: 72ch; }
+    .glass-card { background: rgba(255, 255, 255, 0.88); border: 1px solid rgba(255, 255, 255, 0.96); border-radius: var(--radius-lg); padding: 1.75rem; margin-bottom: 1.4rem; box-shadow: 0 18px 42px -12px rgba(14, 165, 233, 0.12), inset 0 1.5px 2px #ffffff; }
+    .summary-card { border-left: 4px solid var(--cyan-600); background: linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(240, 249, 255, 0.92)); }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 0.75rem; }
+    .mini-card { background: #ffffff; border: 1px solid var(--slate-200); border-radius: var(--radius-md); padding: 1.1rem; }
+    .mini-title { font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; color: var(--cyan-700); margin-bottom: 0.35rem; }
+    h2 { font-size: 1.25rem; font-weight: 800; color: var(--obsidian-950); margin-bottom: 0.75rem; }
+    p, li { font-size: 0.96rem; color: var(--slate-700); max-width: 74ch; margin-bottom: 0.55rem; }
+    main ul { padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.45rem; }
+    footer.site-footer { border-top: 1px solid var(--slate-200); background: rgba(255, 255, 255, 0.88); padding: 2.25rem 0; position: relative; z-index: 2; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 1rem 1.4rem; list-style: none; margin-bottom: 1rem; }
+    .footer-links a { color: var(--slate-600); text-decoration: none; font-size: 0.85rem; font-weight: 600; }
+    .footer-links a:hover { color: var(--cyan-700); }
+    .footer-meta { font-size: 0.82rem; color: var(--slate-500); }
+    @media (max-width: 768px) { .grid-3 { grid-template-columns: 1fr; } .glass-card { padding: 1.25rem; } }
+  </style>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-bar" aria-label="Policy Navigation">
+        <a href="./index.html" class="nav-brand" aria-label="CLINLO Home">
+          <img src="./branding/clinlo_logo_lockup_black.png" alt="CLINLO" width="124" height="30">
+        </a>
+        <ul class="nav-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about-contact.html">About &amp; Contact</a></li>
+          <li><a href="./pricing.html">Pricing &amp; GST</a></li>
+          <li><a href="./terms.html">Terms</a></li>
+          <li><a href="./privacy.html">Privacy &amp; DPDP</a></li>
+          <li><a href="./refund-policy.html">Refunds</a></li>
+          <li><a href="./shipping-delivery.html" class="active">Delivery</a></li>
+          <li><a href="./health-safety.html">Health Safety</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="doc-hero">
+      <div class="eyebrow">Digital Provisioning • 15-Min Desk OTP • Courier SLA</div>
+      <h1>Shipping, Digital Activation &amp; Pickup Policy</h1>
+      <p class="lead">Fulfillment timelines for digital memberships, in-facility gym &amp; Health ATM services at Anantapur, 15-minute front-desk OTP pickup, and optional domestic courier deliveries.</p>
+    </div>
+
+    <section class="glass-card summary-card">
+      <h2>Summary at a Glance</h2>
+      <div class="grid-3">
+        <div class="mini-card">
+          <div class="mini-title">INSTANT QR PASS</div>
+          <p style="font-size:0.88rem;margin:0;">Memberships &amp; Health ATM quotas provision automatically upon verified Cashfree/Razorpay capture webhook.</p>
+        </div>
+        <div class="mini-card">
+          <div class="mini-title">15-MIN DESK OTP PICKUP</div>
+          <p style="font-size:0.88rem;margin:0;">In-stock supplements &amp; apparel collected free at OSGYM reception desk with a 6-digit dynamic OTP.</p>
+        </div>
+        <div class="mini-card">
+          <div class="mini-title">3–7 BIZ DAYS COURIER</div>
+          <p style="font-size:0.88rem;margin:0;">Optional doorstep shipping dispatches within 24–48 business hours with tracking across India.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="glass-card">
+      <h2>1. Instant Digital Provisioning (Memberships &amp; Guest Scans)</h2>
+      <ul>
+        <li><strong>Verified Payment Activation:</strong> Following verified server-side payment capture confirmation (<code>PAYMENT_SUCCESS_WEBHOOK</code> / <code>payment.captured</code>), your membership entitlement, Dynamic QR turnstile key, and Health ATM quota credits activate immediately in your profile.</li>
+        <li><strong>Pre-Launch Reservations:</strong> Waitlist pre-registrations generate a unique Ticket ID (<code>#CLINLO-XXXXXX</code>); membership start dates activate from your physical facility opening / first onboarding date.</li>
+      </ul>
+    </section>
+
+    <section class="glass-card">
+      <h2>2. On-Premise Facility &amp; 15-Minute Front-Desk Pickup</h2>
+      <ul>
+        <li><strong>Facility Location:</strong> Gym training floor and Health ATM services are delivered on-site at 11-1-797, Aravinda Nagar Extension, Anantapur, Andhra Pradesh - 515001 (Operated by PG VENTURES • <code>UDYAM-AP-01-0150979</code>).</li>
+        <li><strong>15-Minute Front-Desk Pickup:</strong> Verified OSGYM store items stocked on-site transition to <code>READY_FOR_PICKUP</code> within 15 minutes during reception hours. Present your 6-digit pickup OTP at the front desk to collect.</li>
+      </ul>
+    </section>
+
+    <section class="glass-card">
+      <h2>3. Optional Doorstep Courier Delivery</h2>
+      <ul>
+        <li><strong>Dispatch &amp; Transit SLA:</strong> Courier orders placed with third-party Member Store vendors dispatch within <strong>24–48 business hours</strong> and deliver within <strong>3–7 business days</strong> depending on destination pin code.</li>
+        <li><strong>Damaged or Tampered Parcels:</strong> Refuse delivery if outer tamper seals are broken and report within 48 hours via <a href="mailto:pavan@clinlo.com?subject=%5BDELIVERY%20ISSUE%5D">pavan@clinlo.com</a> (or <a href="mailto:admin@clinlo.com?subject=%5BDELIVERY%20ISSUE%5D">admin@clinlo.com</a> · <a href="tel:+918341509962">+91 8341509962</a>) with order ID and photos for replacement or full refund.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about-contact.html">About &amp; Grievance Officer</a></li>
+        <li><a href="./pricing.html">Pricing &amp; GST</a></li>
+        <li><a href="./terms.html">Terms of Service</a></li>
+        <li><a href="./privacy.html">Privacy &amp; DPDP Rights</a></li>
+        <li><a href="./refund-policy.html">Refund &amp; Cancellation</a></li>
+        <li><a href="./shipping-delivery.html">Delivery &amp; Pickup</a></li>
+        <li><a href="./health-safety.html">Health ATM Safety</a></li>
+      </ul>
+      <div class="footer-meta">&copy; 2026 CLINLO / OSGYM (PG VENTURES • Proprietor: Mood Pavan Ganesh Naik • UDYAM-AP-01-0150979 • 11-1-797, Aravinda Nagar Extension, Anantapur, Andhra Pradesh - 515001).</div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>Membership Pricing, Guest Scans &amp; GST Disclosures — CLINLO / OSGYM</title>
+  <meta name="description" content="Transparent INR pricing for CLINLO / OSGYM memberships, Health ATM guest scans, 5% SAC 999723 GST rules, Cashfree primary & Razorpay backup rails, and UPI AutoPay limits.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://clinlo.com/pricing.html">
+  <link rel="icon" type="image/svg+xml" href="./branding/clinlo_emblem_exact_black.svg">
+  <link rel="preload" href="./fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/UbuntuMono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    :root {
+      --cyan-50: #f0f9ff; --cyan-100: #e0f2fe; --cyan-200: #bae6fd; --cyan-400: #38bdf8;
+      --cyan-500: #0ea5e9; --cyan-600: #0284c7; --cyan-700: #0369a1;
+      --slate-50: #f8fafc; --slate-100: #f1f5f9; --slate-200: #e2e8f0; --slate-500: #64748b;
+      --slate-600: #475569; --slate-700: #334155; --slate-800: #1e293b; --slate-900: #0f172a;
+      --obsidian-950: #09122c;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      --font-mono: 'Ubuntu Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --radius-md: 16px; --radius-lg: 22px; --radius-pill: 9999px;
+    }
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 300 800; font-display: swap; src: url('./fonts/PlusJakartaSans-latin.woff2') format('woff2'); }
+    @font-face { font-family: 'Ubuntu Mono'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('./fonts/UbuntuMono-400-latin.woff2') format('woff2'); }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-size: 16px; background: #f6fafd; -webkit-font-smoothing: antialiased; }
+    body { font-family: var(--font-sans); background: #f6fafd; color: var(--slate-900); line-height: 1.65; overflow-x: hidden; min-height: 100vh; }
+    .bg-grid {
+      position: fixed; inset: 0; pointer-events: none; z-index: 0; background-color: #f6fafd;
+      background-image: linear-gradient(to right, rgba(203, 213, 225, 0.16) 1px, transparent 1px), linear-gradient(to bottom, rgba(203, 213, 225, 0.16) 1px, transparent 1px),
+        radial-gradient(ellipse 90% 60% at 50% -10%, rgba(224, 242, 254, 0.85) 0%, rgba(237, 233, 254, 0.4) 45%, transparent 75%);
+      background-size: 64px 64px, 64px 64px, 100% 100%;
+    }
+    :focus-visible { outline: 2px solid var(--cyan-600); outline-offset: 3px; }
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; position: relative; z-index: 1; }
+    header.site-header { position: sticky; top: 0; z-index: 50; padding: 0.9rem 0; background: rgba(246, 250, 253, 0.86); backdrop-filter: blur(18px); border-bottom: 1px solid rgba(203, 213, 225, 0.45); }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .nav-brand img { height: 30px; width: auto; display: block; }
+    .nav-links { display: flex; flex-direction: row; align-items: center; gap: 0.35rem; list-style: none; flex-wrap: wrap; padding-left: 0; }
+    .nav-links a { text-decoration: none; color: var(--slate-700); font-size: 0.85rem; font-weight: 600; padding: 0.4rem 0.78rem; border-radius: var(--radius-pill); transition: background 0.2s, color 0.2s; white-space: nowrap; }
+    .nav-links a:hover, .nav-links a.active { background: #ffffff; color: var(--cyan-700); box-shadow: 0 2px 10px rgba(14, 165, 233, 0.12); }
+    main { padding: 2.5rem 0 4rem; }
+    .doc-hero { margin-bottom: 2rem; }
+    .eyebrow { display: inline-flex; font-family: var(--font-mono); font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--cyan-700); background: rgba(255, 255, 255, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); padding: 0.35rem 0.9rem; border-radius: var(--radius-pill); margin-bottom: 0.9rem; }
+    h1 { font-size: clamp(1.85rem, 4vw, 2.75rem); font-weight: 800; letter-spacing: -0.03em; color: var(--obsidian-950); line-height: 1.15; margin-bottom: 0.75rem; }
+    .lead { font-size: 1.05rem; color: var(--slate-600); max-width: 72ch; }
+    .glass-card { background: rgba(255, 255, 255, 0.86); border: 1px solid rgba(255, 255, 255, 0.95); border-radius: var(--radius-lg); padding: 1.75rem; margin-bottom: 1.5rem; box-shadow: 0 18px 42px -12px rgba(14, 165, 233, 0.12), inset 0 1.5px 2px #ffffff; }
+    .summary-card { border-left: 4px solid var(--cyan-600); background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(240, 249, 255, 0.92)); }
+    .tier-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin: 1.25rem 0; }
+    .tier-box { background: #ffffff; border: 1px solid var(--slate-200); border-radius: var(--radius-md); padding: 1.25rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; }
+    .tier-box.featured { border: 2px solid var(--cyan-500); box-shadow: 0 12px 28px -8px rgba(14, 165, 233, 0.22); }
+    .tier-tag { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; color: var(--cyan-700); background: var(--cyan-50); padding: 0.2rem 0.55rem; border-radius: var(--radius-pill); width: fit-content; }
+    .tier-name { font-size: 1.1rem; font-weight: 800; color: var(--obsidian-950); }
+    .tier-price { font-size: 1.75rem; font-weight: 800; color: var(--slate-900); }
+    .tier-strike { font-size: 0.9rem; color: var(--slate-500); text-decoration: line-through; margin-right: 0.4rem; }
+    .tier-meta { font-size: 0.84rem; color: var(--slate-600); }
+    .table-wrap { overflow-x: auto; margin-top: 0.75rem; }
+    table { width: 100%; border-collapse: collapse; min-width: 540px; }
+    th, td { text-align: left; padding: 0.75rem 0.8rem; border-bottom: 1px solid var(--slate-200); font-size: 0.9rem; vertical-align: top; }
+    th { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--slate-600); background: #f8fafc; }
+    .badge-active { display: inline-block; font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; color: #047857; background: rgba(16, 185, 129, 0.12); padding: 0.18rem 0.55rem; border-radius: var(--radius-pill); }
+    .badge-muted { display: inline-block; font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; color: #92400e; background: rgba(245, 158, 11, 0.14); padding: 0.18rem 0.55rem; border-radius: var(--radius-pill); }
+    .btn-cta { display: inline-flex; align-items: center; justify-content: center; padding: 0.65rem 1.1rem; border-radius: var(--radius-pill); background: var(--obsidian-950); color: #ffffff; text-decoration: none; font-size: 0.86rem; font-weight: 650; }
+    .btn-cta:hover { background: var(--cyan-700); }
+    h2 { font-size: 1.3rem; font-weight: 800; color: var(--obsidian-950); margin-bottom: 0.85rem; }
+    p, li { font-size: 0.95rem; color: var(--slate-700); max-width: 74ch; }
+    main ul { padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.4rem; }
+    footer.site-footer { border-top: 1px solid var(--slate-200); background: rgba(255, 255, 255, 0.88); padding: 2.25rem 0; position: relative; z-index: 2; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 1rem 1.4rem; list-style: none; margin-bottom: 1rem; }
+    .footer-links a { color: var(--slate-600); text-decoration: none; font-size: 0.85rem; font-weight: 600; }
+    .footer-links a:hover { color: var(--cyan-700); }
+    .footer-meta { font-size: 0.82rem; color: var(--slate-500); }
+    @media (max-width: 960px) { .tier-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 600px) { .tier-grid { grid-template-columns: 1fr; } .glass-card { padding: 1.25rem; } }
+  </style>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-bar" aria-label="Policy Navigation">
+        <a href="./index.html" class="nav-brand" aria-label="CLINLO Home">
+          <img src="./branding/clinlo_logo_lockup_black.png" alt="CLINLO" width="124" height="30">
+        </a>
+        <ul class="nav-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about-contact.html">About &amp; Contact</a></li>
+          <li><a href="./pricing.html" class="active">Pricing &amp; GST</a></li>
+          <li><a href="./terms.html">Terms</a></li>
+          <li><a href="./privacy.html">Privacy &amp; DPDP</a></li>
+          <li><a href="./refund-policy.html">Refunds</a></li>
+          <li><a href="./shipping-delivery.html">Delivery</a></li>
+          <li><a href="./health-safety.html">Health Safety</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="doc-hero">
+      <div class="eyebrow">INR Catalog • SAC 999723 • RBI UPI AutoPay Cap</div>
+      <h1>Transparent Pricing, GST &amp; Payment Rails</h1>
+      <p class="lead">Authoritative server-verified INR membership rates, walk-in Health ATM scan fees, Fuel Bar &amp; store pricing bands, 5% SAC <code>999723</code> GST treatment, and gateway payment rail availability.</p>
+    </div>
+
+    <section class="glass-card summary-card">
+      <h2>Summary at a Glance</h2>
+      <ul>
+        <li><strong>Zero Drip Pricing:</strong> All listed membership prices (<strong>₹1,999 – ₹13,999</strong>) are final consumer amounts (initially exempt under the ₹20 Lakh turnover threshold; once GST-registered, inclusive of <strong>5% GST w/o ITC under SAC 999723</strong> per Notification No. 15/2025–CT(R)).</li>
+        <li><strong>Under RBI ₹15,000 AutoPay Cap:</strong> Every membership tier (even stressed +5% = ₹14,698.95) sits below RBI's ₹15,000 AFA-free UPI AutoPay ceiling.</li>
+        <li><strong>Payment Gateways:</strong> Primary via <strong>Cashfree</strong> (UPI, Cards, Net Banking; UPI AutoPay subject to written pricing confirmation), backup redundancy via <strong>Razorpay</strong>. <strong>Card Recurring Mandates</strong> are marked <em>Evaluate Separately</em> and disabled.</li>
+      </ul>
+    </section>
+
+    <section class="glass-card">
+      <h2>1. Founding Wellness Membership Tiers (INR)</h2>
+      <div class="tier-grid">
+        <div class="tier-box">
+          <div>
+            <span class="tier-tag">MONTHLY (30 DAYS)</span>
+            <div class="tier-name" style="margin-top:0.5rem;">Monthly Pass</div>
+            <div style="margin:0.5rem 0;"><span class="tier-strike">₹3,999</span><span class="tier-price">₹1,999</span></div>
+            <p class="tier-meta">Full gym access, 1x 3D biometric mapping &amp; cardio-pulmonary scan. Pause quota: <strong>0 days</strong>.</p>
+          </div>
+          <a href="./index.html#waitlist" class="btn-cta">Reserve Monthly</a>
+        </div>
+        <div class="tier-box">
+          <div>
+            <span class="tier-tag">QUARTERLY (90 DAYS)</span>
+            <div class="tier-name" style="margin-top:0.5rem;">Quarterly Protocol</div>
+            <div style="margin:0.5rem 0;"><span class="tier-strike">₹11,999</span><span class="tier-price">₹5,999</span></div>
+            <p class="tier-meta">Full gym access, 2x longitudinal scans &amp; concierge onboarding. Pause quota: <strong>10 days</strong>.</p>
+          </div>
+          <a href="./index.html#waitlist" class="btn-cta">Reserve Quarterly</a>
+        </div>
+        <div class="tier-box featured">
+          <div>
+            <span class="tier-tag">HALF YEARLY (180 DAYS)</span>
+            <div class="tier-name" style="margin-top:0.5rem;">Half Yearly Protocol</div>
+            <div style="margin:0.5rem 0;"><span class="tier-strike">₹23,999</span><span class="tier-price">₹8,999</span></div>
+            <p class="tier-meta">Unlimited non-invasive biometric scans, monthly trainer review &amp; priority slots. Pause quota: <strong>20 days</strong>.</p>
+          </div>
+          <a href="./index.html#waitlist" class="btn-cta">Reserve Half Yearly</a>
+        </div>
+        <div class="tier-box">
+          <div>
+            <span class="tier-tag">ANNUAL VIP (365 DAYS)</span>
+            <div class="tier-name" style="margin-top:0.5rem;">Annual VIP Protocol</div>
+            <div style="margin:0.5rem 0;"><span class="tier-strike">₹34,999</span><span class="tier-price">₹13,999</span></div>
+            <p class="tier-meta">Longitudinal mapping, quarterly comprehensive non-invasive panels &amp; 4 guest passes/quarter. Pause quota: <strong>45 days</strong>.</p>
+          </div>
+          <a href="./index.html#waitlist" class="btn-cta">Reserve Annual VIP</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="glass-card">
+      <h2>2. Walk-In Health ATM Guest Scans, Fuel Bar &amp; Member Store</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Offering</th><th>Price (INR)</th><th>Scope &amp; Fulfillment</th><th>Tax / HSN / SAC</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Guest 10-Vital Non-Invasive Scan</strong></td><td><strong>₹199</strong></td><td>Height, Weight, BMI, BP (SBP/DBP/MAP), Pulse, SpO2, IR Temp, Basic Body Fat &amp; BMR</td><td>SAC <code>999723</code></td></tr>
+            <tr><td><strong>Guest Vitals + 8-Electrode BIA Scan</strong></td><td><strong>₹349</strong></td><td>Full non-invasive vitals + segmental muscle mass, visceral fat rating &amp; water balance</td><td>SAC <code>999723</code></td></tr>
+            <tr><td><strong>Guest Comprehensive Wellness Panel</strong></td><td><strong>₹499</strong></td><td>Full non-invasive biometric profile + longitudinal PDF report &amp; TDEE guidance</td><td>SAC <code>999723</code></td></tr>
+            <tr><td><strong>OSGYM Fuel Bar &amp; Recovery Shakes</strong></td><td>₹90 – ₹280</td><td>Prepared whey shakes, electrolytes, cold brew &amp; healthy snacks (counter pickup)</td><td>Applicable Food GST / Non-GST</td></tr>
+            <tr><td><strong>In-App Member Store &amp; Apparel</strong></td><td>₹499 – ₹6,499</td><td>Sealed lab-tested supplements (FSSAI/batch displayed) &amp; gym gear; 15-min OTP pickup or courier</td><td>MRP-inclusive GST by SKU</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="glass-card">
+      <h2>3. Payment Methods &amp; Gateway Governance</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Payment Method</th><th>Primary Provider</th><th>Backup Provider</th><th>Availability &amp; Terms</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>UPI One-Time (Intent / QR / Collect)</strong></td><td>Cashfree (PG <code>2025-01-01</code>)</td><td>Razorpay</td><td><span class="badge-active">Active Post-KYB</span></td></tr>
+            <tr><td><strong>Credit &amp; Debit Cards (One-Time)</strong></td><td>Cashfree (PG <code>2025-01-01</code>)</td><td>Razorpay</td><td><span class="badge-active">Active Post-KYB</span></td></tr>
+            <tr><td><strong>Net Banking</strong></td><td>Cashfree (PG <code>2025-01-01</code>)</td><td>Razorpay</td><td><span class="badge-active">Active Post-KYB</span></td></tr>
+            <tr><td><strong>Automatic UPI Renewals (UPI AutoPay)</strong></td><td>Cashfree (Sub <code>2026-01-01</code>)</td><td>Razorpay</td><td><span class="badge-muted">Subject to Written Pricing</span> • RBI ₹15,000 cap &amp; 24h Pre-Debit Notice enforced</td></tr>
+            <tr><td><strong>Card Recurring Mandates</strong></td><td>—</td><td>—</td><td><span class="badge-muted">Evaluate Separately (Disabled)</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:0.85rem;"><strong>GST Disclosure:</strong> Under Notification No. 15/2025–Central Tax (Rate) effective 22 September 2025, fitness and physical well-being services under <code>SAC 999723</code> attract mandatory <strong>5% GST without Input Tax Credit (ITC)</strong> (2.5% CGST + 2.5% SGST). PG VENTURES (CLINLO / OSGYM) currently operates as <strong>GST Exempted (Micro Enterprise under <code>UDYAM-AP-01-0150979</code>; aggregate turnover below ₹20,00,000 threshold per CGST Act s. 22; 5% GST without ITC under SAC 999723 applicable upon GST registration)</strong> without charging extra GST over advertised prices. See our <a href="./refund-policy.html">Refund &amp; Cancellation Policy</a> for 24-hour unused cooling-off refunds (5–7 business days to original source) and Pause quotas.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about-contact.html">About &amp; Grievance Officer</a></li>
+        <li><a href="./pricing.html">Pricing &amp; GST</a></li>
+        <li><a href="./terms.html">Terms of Service</a></li>
+        <li><a href="./privacy.html">Privacy &amp; DPDP Rights</a></li>
+        <li><a href="./refund-policy.html">Refund &amp; Cancellation</a></li>
+        <li><a href="./shipping-delivery.html">Delivery &amp; Pickup</a></li>
+        <li><a href="./health-safety.html">Health ATM Safety</a></li>
+      </ul>
+      <div class="footer-meta">&copy; 2026 CLINLO / OSGYM (PG VENTURES • Proprietor: Mood Pavan Ganesh Naik • UDYAM-AP-01-0150979 • 11-1-797, Aravinda Nagar Extension, Anantapur, Andhra Pradesh - 515001). All amounts in INR.</div>
+    </div>
+  </footer>
+</body>
+</html>

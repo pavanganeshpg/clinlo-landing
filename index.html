@@ -7,8 +7,8 @@
   
   <!-- SEO & Canonical Metadata -->
   <meta name="description" content="The Clinlo Architecture. Pre-Launch Access • COMING SOON IN ATP.">
-  <meta name="keywords" content="Clinlo, 3D biometric mapping, preventive healthcare, clinical biomarker intelligence, non-invasive diagnostics">
-  <meta name="author" content="Clinlo, Inc.">
+  <meta name="keywords" content="Clinlo, 3D biometric mapping, preventive wellness, biomarker telemetry, non-invasive biometrics">
+  <meta name="author" content="CLINLO / OSGYM (PG VENTURES — Proprietor: Mood Pavan Ganesh Naik)">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://clinlo.com/">
 
@@ -1428,6 +1428,77 @@
       justify-content: center;
       gap: 0.45rem;
       text-align: center;
+      flex-wrap: wrap;
+    }
+
+    .waitlist-consent-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+      text-align: left;
+      background: rgba(248, 250, 252, 0.92);
+      border: 1px solid rgba(203, 213, 225, 0.78);
+      border-radius: 14px;
+      padding: 0.95rem 1.05rem;
+    }
+
+    .consent-check-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      font-size: 0.85rem;
+      line-height: 1.5;
+      color: #1e293b;
+      cursor: pointer;
+    }
+
+    .consent-check-label input[type="checkbox"] {
+      width: 19px;
+      height: 19px;
+      min-width: 19px;
+      margin-top: 0.15rem;
+      accent-color: #0284c7;
+      cursor: pointer;
+    }
+
+    .consent-check-label a {
+      color: #0369a1;
+      font-weight: 650;
+      text-decoration: underline;
+    }
+
+    .consent-optional-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #475569;
+      background: #e2e8f0;
+      padding: 0.05rem 0.42rem;
+      border-radius: 6px;
+      margin-right: 0.3rem;
+    }
+
+    .footer-legal-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem 1.3rem;
+      list-style: none;
+      margin-bottom: 1.35rem;
+      padding-top: 1.15rem;
+      border-top: 1px solid rgba(226, 232, 240, 0.65);
+    }
+
+    .footer-legal-links a {
+      color: var(--slate-600);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .footer-legal-links a:hover {
+      color: var(--cyan-600);
+      text-decoration: underline;
     }
 
     .btn-submit-waitlist::before {
@@ -2365,9 +2436,9 @@
             </div>
             <h3 class="feature-title">Zero-Trust Telemetry</h3>
             <p class="feature-text">
-              Cryptographically verified, end-to-end encrypted health data architecture designed from the ground up for strict HIPAA, GDPR, and ISO 27001 regulatory compliance.
+              Cryptographically verified, end-to-end encrypted biometric data architecture designed from the ground up for India&rsquo;s DPDP Act 2023 &amp; DPDP Rules 2025 with AES-256-GCM encryption and an immutable consent ledger.
             </p>
-            <div class="feature-metric-badge">HIPAA / GDPR READY • 0-LEAK</div>
+            <div class="feature-metric-badge">DPDP-READY • ENCRYPTED CONSENT LEDGER</div>
           </div>
         </div>
       </div>
@@ -2445,10 +2516,10 @@
                 </div>
                 <ul class="tier-features-list">
                   <li>Unlimited 3D Biometric Station Scans</li>
-                  <li>Cellular Longevity & Metabolic Scoring</li>
-                  <li>Monthly Dedicated Physician Review</li>
-                  <li>Genetic Transcription Risk Assessment</li>
-                  <li>Priority Booking & Private Recovery Suite</li>
+                  <li>Cellular Longevity &amp; Metabolic Scoring</li>
+                  <li>Monthly Biometric Progress &amp; Trainer Review</li>
+                  <li>Longitudinal Metabolic &amp; Body Comp Trend Report</li>
+                  <li>Priority Booking &amp; Private Recovery Suite</li>
                 </ul>
               </div>
             </div>
@@ -2467,8 +2538,8 @@
                 <ul class="tier-features-list">
                   <li>Comprehensive Longitudinal 3D Mapping</li>
                   <li>Dedicated 24/7 Longevity Concierge</li>
-                  <li>Full Cellular, Hormonal & DNA Workups</li>
-                  <li>Unlimited Guest Diagnostics (4 / Quarter)</li>
+                  <li>Quarterly Comprehensive Non-Invasive Wellness Panels</li>
+                  <li>4 Guest Non-Invasive Health ATM Passes / Quarter</li>
                   <li>Lifetime Grandfathered Renewal Rate</li>
                 </ul>
               </div>
@@ -2502,15 +2573,36 @@
               </div>
             </div>
 
+            <div class="waitlist-consent-stack" role="group" aria-label="Legal and Data Privacy Consents">
+              <label class="consent-check-label" for="waitlist-consent-core">
+                <input type="checkbox" id="waitlist-consent-core" name="consent_core">
+                <span>
+                  I confirm I am <strong>18+ years old</strong> and accept the
+                  <a href="./terms.html" target="_blank" rel="noopener">Terms of Service</a>,
+                  <a href="./privacy.html#standalone-dpdp-notice" target="_blank" rel="noopener">DPDP Privacy Notice</a>
+                  (core onboarding &amp; de-identified R&amp;D under s.17(2)(b)),
+                  <a href="./refund-policy.html" target="_blank" rel="noopener">Refund Policy</a> (24h unused cooling-off / 5–7 biz days), and
+                  <a href="./health-safety.html" target="_blank" rel="noopener">Health ATM Safety Rules</a>.
+                </span>
+              </label>
+              <label class="consent-check-label" for="waitlist-consent-partner">
+                <input type="checkbox" id="waitlist-consent-partner" name="consent_partner">
+                <span>
+                  <span class="consent-optional-tag">OPTIONAL</span>
+                  Yes — I opt in to receive curated wellness perks and referrals from <strong>IRDAI-licensed insurance &amp; wellness partners</strong> (zero penalty if skipped; 1-click withdrawal in <a href="./privacy.html#rights-center" target="_blank" rel="noopener">Privacy Center</a>).
+                </span>
+              </label>
+            </div>
+
             <div id="waitlist-form-error" class="form-error-banner" role="alert" aria-live="assertive"></div>
 
             <button type="submit" id="waitlist-submit-btn" class="btn-submit-waitlist">
               Claim 50% Discount
             </button>
 
-            <div class="form-trust-note" aria-hidden="true">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-              <span>Zero-Spam Guarantee • Direct Concierge Confirmation • No Payment Required Today</span>
+            <div class="form-trust-note">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+              <span>No Payment Required Today • Dispatched to admin@clinlo.com via CLINLO API or FormSubmit/Web3Forms relay • <a href="./pricing.html" style="color:#0369a1;">Transparent Pricing &amp; GST</a></span>
             </div>
           </form>
 
@@ -2569,8 +2661,18 @@
         </ul>
       </div>
 
+      <ul class="footer-legal-links" aria-label="Legal and Compliance Pages">
+        <li><a href="./about-contact.html">About &amp; Grievance Officer</a></li>
+        <li><a href="./pricing.html">Pricing &amp; GST</a></li>
+        <li><a href="./terms.html">Terms of Service</a></li>
+        <li><a href="./privacy.html">Privacy &amp; DPDP Rights</a></li>
+        <li><a href="./refund-policy.html">Refund &amp; Cancellation</a></li>
+        <li><a href="./shipping-delivery.html">Delivery &amp; Pickup</a></li>
+        <li><a href="./health-safety.html">Health ATM Safety</a></li>
+      </ul>
+
       <div class="footer-bottom">
-        <div>&copy; 2026 Clinlo, Inc. All rights reserved. Registered trademark of Clinlo.</div>
+        <div>&copy; 2026 CLINLO / OSGYM (PG VENTURES • Proprietor: Mood Pavan Ganesh Naik • UDYAM-AP-01-0150979 • 11-1-797, Aravinda Nagar Extension, Anantapur, Andhra Pradesh - 515001). Non-diagnostic preventive wellness technology.</div>
       </div>
     </div>
   </footer>
@@ -2999,6 +3101,8 @@
       const nameInput = document.getElementById('waitlist-name');
       const phoneInput = document.getElementById('waitlist-phone');
       const emailInput = document.getElementById('waitlist-email');
+      const consentCoreInput = document.getElementById('waitlist-consent-core');
+      const consentPartnerInput = document.getElementById('waitlist-consent-partner');
       const planKey = document.getElementById('waitlist-selected-plan').value;
       const planName = document.getElementById('waitlist-plan-name').value;
       const planPrice = document.getElementById('waitlist-plan-price').value;
@@ -3051,6 +3155,27 @@
         showFormError('Please enter a valid email address, or leave it blank.', emailInput);
         return;
       }
+
+      if (consentCoreInput && !consentCoreInput.checked) {
+        showFormError('Please confirm you are 18+ and accept the Terms of Service, DPDP Privacy Notice, and Refund Policy to continue.', consentCoreInput);
+        return;
+      }
+
+      const partnerOptIn = Boolean(consentPartnerInput && consentPartnerInput.checked);
+      const consentBundle = {
+        age_18_plus: true,
+        core_service: true,
+        terms_privacy_refund: true,
+        health_safety_parq: true,
+        optional_partner_insurance_share: partnerOptIn,
+        optional_marketing: false,
+        terms_version: '2026-12-v1',
+        privacy_notice_version: '2026-12-v1',
+        refund_policy_version: '2026-12-v1',
+        health_safety_version: '2026-12-v1',
+        language: 'en',
+        channel: 'landing_waitlist'
+      };
 
       // 2. Client-side sliding 60-second rate limiting (max 10 submissions per 60s)
       const nowMs = Date.now();
@@ -3105,6 +3230,8 @@
                 original_price: originalPrice,
                 target_admin: 'admin@clinlo.com',
                 sync_mail: true,
+                consent_accepted: true,
+                consent_bundle: consentBundle,
                 _hp_security_check: '',
                 timestamp: Date.now()
               }),
@@ -3180,6 +3307,9 @@
                   plan_price: planPrice,
                   plan_period: planPeriod,
                   original_price: originalPrice,
+                  consent_accepted: true,
+                  partner_insurance_opt_in: partnerOptIn ? 'YES_OPT_IN' : 'NO_SKIPPED',
+                  consent_bundle: consentBundle,
                   admin_target: 'admin@clinlo.com',
                   _hp_security_check: '',
                   timestamp: new Date().toISOString()
@@ -3227,6 +3357,8 @@
                 plan_key: planKey,
                 price: `₹${planPrice} (${planPeriod})`,
                 original_price: `₹${originalPrice}`,
+                consent_18_plus_terms_dpdp: 'ACCEPTED_2026-12-v1',
+                partner_insurance_opt_in: partnerOptIn ? 'YES_OPT_IN' : 'NO_SKIPPED',
                 admin_target: 'admin@clinlo.com',
                 timestamp: new Date().toISOString()
               };
@@ -3282,6 +3414,8 @@
             formParams.set('plan_key', planKey);
             formParams.set('price', `₹${planPrice} (${planPeriod})`);
             formParams.set('original_price', `₹${originalPrice}`);
+            formParams.set('consent_18_plus_terms_dpdp', 'ACCEPTED_2026-12-v1');
+            formParams.set('partner_insurance_opt_in', partnerOptIn ? 'YES_OPT_IN' : 'NO_SKIPPED');
             formParams.set('admin_target', 'admin@clinlo.com');
             formParams.set('timestamp', new Date().toISOString());
 

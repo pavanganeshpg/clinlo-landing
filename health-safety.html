@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <title>Health ATM Clinical Boundary &amp; Safety Interlocks — CLINLO / OSGYM</title>
+  <meta name="description" content="Non-invasive vs diagnostic boundary, mandatory Pacemaker and Pregnancy BIA locks, unified SBP >= 160 or DBP >= 100 heavy-rig lockout, E-Stop dump, UV-C sanitization, and R&D de-identification.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://clinlo.com/health-safety.html">
+  <link rel="icon" type="image/svg+xml" href="./branding/clinlo_emblem_exact_black.svg">
+  <link rel="preload" href="./fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/UbuntuMono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    :root {
+      --cyan-50: #f0f9ff; --cyan-600: #0284c7; --cyan-700: #0369a1;
+      --slate-200: #e2e8f0; --slate-500: #64748b; --slate-600: #475569; --slate-700: #334155; --slate-900: #0f172a;
+      --obsidian-950: #09122c;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      --font-mono: 'Ubuntu Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --radius-md: 16px; --radius-lg: 22px; --radius-pill: 9999px;
+    }
+    @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 300 800; font-display: swap; src: url('./fonts/PlusJakartaSans-latin.woff2') format('woff2'); }
+    @font-face { font-family: 'Ubuntu Mono'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('./fonts/UbuntuMono-400-latin.woff2') format('woff2'); }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-size: 16px; background: #f6fafd; -webkit-font-smoothing: antialiased; }
+    body { font-family: var(--font-sans); background: #f6fafd; color: var(--slate-900); line-height: 1.65; overflow-x: hidden; min-height: 100vh; }
+    .bg-grid {
+      position: fixed; inset: 0; pointer-events: none; z-index: 0; background-color: #f6fafd;
+      background-image: linear-gradient(to right, rgba(203, 213, 225, 0.16) 1px, transparent 1px), linear-gradient(to bottom, rgba(203, 213, 225, 0.16) 1px, transparent 1px),
+        radial-gradient(ellipse 90% 60% at 50% -10%, rgba(224, 242, 254, 0.85) 0%, rgba(237, 233, 254, 0.4) 45%, transparent 75%);
+      background-size: 64px 64px, 64px 64px, 100% 100%;
+    }
+    :focus-visible { outline: 2px solid var(--cyan-600); outline-offset: 3px; }
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; position: relative; z-index: 1; }
+    header.site-header { position: sticky; top: 0; z-index: 50; padding: 0.9rem 0; background: rgba(246, 250, 253, 0.86); backdrop-filter: blur(18px); border-bottom: 1px solid rgba(203, 213, 225, 0.45); }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .nav-brand img { height: 30px; width: auto; display: block; }
+    .nav-links { display: flex; flex-direction: row; align-items: center; gap: 0.35rem; list-style: none; flex-wrap: wrap; padding-left: 0; }
+    .nav-links a { text-decoration: none; color: var(--slate-700); font-size: 0.85rem; font-weight: 600; padding: 0.4rem 0.78rem; border-radius: var(--radius-pill); transition: background 0.2s, color 0.2s; white-space: nowrap; }
+    .nav-links a:hover, .nav-links a.active { background: #ffffff; color: var(--cyan-700); box-shadow: 0 2px 10px rgba(14, 165, 233, 0.12); }
+    main { padding: 2.5rem 0 4rem; }
+    .doc-hero { margin-bottom: 2rem; }
+    .eyebrow { display: inline-flex; font-family: var(--font-mono); font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--cyan-700); background: rgba(255, 255, 255, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); padding: 0.35rem 0.9rem; border-radius: var(--radius-pill); margin-bottom: 0.9rem; }
+    h1 { font-size: clamp(1.85rem, 4vw, 2.75rem); font-weight: 800; letter-spacing: -0.03em; color: var(--obsidian-950); line-height: 1.15; margin-bottom: 0.75rem; }
+    .lead { font-size: 1.05rem; color: var(--slate-600); max-width: 72ch; }
+    .glass-card { background: rgba(255, 255, 255, 0.88); border: 1px solid rgba(255, 255, 255, 0.96); border-radius: var(--radius-lg); padding: 1.75rem; margin-bottom: 1.4rem; box-shadow: 0 18px 42px -12px rgba(14, 165, 233, 0.12), inset 0 1.5px 2px #ffffff; }
+    .alert-card { border-left: 4px solid #dc2626; background: linear-gradient(135deg, rgba(255, 255, 255, 0.97), rgba(254, 242, 242, 0.88)); }
+    .table-wrap { overflow-x: auto; margin-top: 0.75rem; }
+    table { width: 100%; border-collapse: collapse; min-width: 520px; }
+    th, td { text-align: left; padding: 0.72rem 0.8rem; border-bottom: 1px solid var(--slate-200); font-size: 0.9rem; vertical-align: top; }
+    th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--slate-600); background: #f8fafc; }
+    h2 { font-size: 1.25rem; font-weight: 800; color: var(--obsidian-950); margin-bottom: 0.75rem; }
+    p, li { font-size: 0.96rem; color: var(--slate-700); max-width: 74ch; margin-bottom: 0.55rem; }
+    main ul { padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.45rem; }
+    footer.site-footer { border-top: 1px solid var(--slate-200); background: rgba(255, 255, 255, 0.88); padding: 2.25rem 0; position: relative; z-index: 2; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 1rem 1.4rem; list-style: none; margin-bottom: 1rem; }
+    .footer-links a { color: var(--slate-600); text-decoration: none; font-size: 0.85rem; font-weight: 600; }
+    .footer-links a:hover { color: var(--cyan-700); }
+    .footer-meta { font-size: 0.82rem; color: var(--slate-500); }
+    @media (max-width: 640px) { .glass-card { padding: 1.25rem; } }
+  </style>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-bar" aria-label="Policy Navigation">
+        <a href="./index.html" class="nav-brand" aria-label="CLINLO Home">
+          <img src="./branding/clinlo_logo_lockup_black.png" alt="CLINLO" width="124" height="30">
+        </a>
+        <ul class="nav-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about-contact.html">About &amp; Contact</a></li>
+          <li><a href="./pricing.html">Pricing &amp; GST</a></li>
+          <li><a href="./terms.html">Terms</a></li>
+          <li><a href="./privacy.html">Privacy &amp; DPDP</a></li>
+          <li><a href="./refund-policy.html">Refunds</a></li>
+          <li><a href="./shipping-delivery.html">Delivery</a></li>
+          <li><a href="./health-safety.html" class="active">Health Safety</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="doc-hero">
+      <div class="eyebrow">Non-Invasive Boundary • Hardware Interlocks • Second Schedule R&amp;D</div>
+      <h1>Health ATM Safety &amp; Medical Boundary Policy</h1>
+      <p class="lead">Mandatory clinical exclusions, Pacemaker/Pregnancy BIA interlocks, unified cardiovascular heavy-rig lockout thresholds, and statutory medical separation for OSGYM Anantapur.</p>
+    </div>
+
+    <section class="glass-card alert-card">
+      <h2>Critical Safety &amp; Non-Diagnostic Boundary</h2>
+      <ul>
+        <li><strong>Wellness Telemetry — Not Medical Diagnosis:</strong> CLINLO / OSGYM Health ATM stations are fitness &amp; preventive wellness terminals, not licensed hospitals or pathology clinics under the AP Allopathic Private Medical Care Establishments Act 2002 or NMC Act s. 34. Readings do not diagnose, treat, cure, or prescribe for any disease (Drugs &amp; Magic Remedies Act, 1954 compliant).</li>
+        <li><strong>Mandatory Gate 5 Hardware Interlocks:</strong> Members with a <strong>cardiac pacemaker / implanted electronic medical device</strong> or who are <strong>pregnant</strong> are strictly locked out of 50 kHz Bioelectrical Impedance Analysis (BIA) electrical current modules.</li>
+        <li><strong>Unified Cardiovascular Rig Lockout:</strong> Any reading of <strong>Systolic BP &ge; 160 mmHg or Diastolic BP &ge; 100 mmHg</strong> automatically locks heavy strength-training rigs, alerts floor staff, initiates a 10-minute seated re-check, and advises prompt consultation with a Registered Medical Practitioner.</li>
+      </ul>
+    </section>
+
+    <section class="glass-card">
+      <h2>1. Active Non-Invasive Modules vs. Locked Clinical Modules</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Module Category</th><th>Specific Sensors / Tests</th><th>Operational Status &amp; Legal Boundary</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Retained Non-Invasive Vitals</strong></td><td>Ultrasonic Height, Load-Cell Weight, BMI, Automated Oscillometric NIBP Cuff, Pulse Oximetry (<code>SpO2</code>), Infrared Temperature</td><td><strong>Active</strong> — zero skin puncture, zero biohazard sharps, safe self-service wellness telemetry.</td></tr>
+            <tr><td><strong>8-Electrode Multi-Frequency BIA</strong></td><td>Body Fat %, Skeletal Muscle Mass, Visceral Fat Rating, Total Body Water, BMR (<code>kcal</code>)</td><td><strong>Active (Gated)</strong> — strictly disabled whenever Pacemaker or Pregnancy flag is active (Gate 5).</td></tr>
+            <tr><td><strong>Invasive / Biohazard Modules</strong></td><td>Capillary Finger-Prick Glucose / HbA1c strips, Lipid strips, Urine strips, Diagnostic 12-Lead ECG</td><td><strong>Disabled / Locked by Default</strong> — activated only if facility obtains registered clinical laboratory staffing and Bio-Medical Waste Management Rules, 2016 authorization.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="glass-card">
+      <h2>2. Hardware Safety Controls &amp; Hygiene Protocol</h2>
+      <ul>
+        <li><strong>Mechanical Emergency Stop (E-Stop):</strong> Accessible hardware E-Stop dumps blood-pressure cuff pneumatic pressure to <code>0 mmHg</code> within <strong>&lt; 350 ms</strong> and disconnects AC BIA excitation immediately.</li>
+        <li><strong>Inter-User UV-C Sanitization:</strong> Footplates, handles, and cuff surfaces undergo a mandatory <strong>20-second UV-C cycle</strong> and wipe-down between consecutive users.</li>
+        <li><strong>3D Showcase vs. On-Site Scan:</strong> The interactive 3D anatomical showcase on <a href="./index.html">clinlo.com</a> is an educational software visualization only.</li>
+      </ul>
+    </section>
+
+    <section class="glass-card">
+      <h2>3. Health Data Isolation &amp; Second Schedule R&amp;D Boundary</h2>
+      <p>Health ATM readings collected over isolated facility VLAN 30 are encrypted using <code>AES-256-GCM</code> and stored separately from marketing lists. When anonymized cohorts are used for internal wellness R&amp;D under <strong>DPDP Act s. 17(2)(b)</strong>, <strong>Rule 16</strong>, and the <strong>Second Schedule</strong>, all direct identifiers are stripped (<code>k &ge; 5</code> cohort thresholds) and results are <strong>never</strong> used to price, deny, or underwrite any individual.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about-contact.html">About &amp; Grievance Officer</a></li>
+        <li><a href="./pricing.html">Pricing &amp; GST</a></li>
+        <li><a href="./terms.html">Terms of Service</a></li>
+        <li><a href="./privacy.html">Privacy &amp; DPDP Rights</a></li>
+        <li><a href="./refund-policy.html">Refund &amp; Cancellation</a></li>
+        <li><a href="./shipping-delivery.html">Delivery &amp; Pickup</a></li>
+        <li><a href="./health-safety.html">Health ATM Safety</a></li>
+      </ul>
+      <div class="footer-meta">&copy; 2026 CLINLO / OSGYM (PG VENTURES • Proprietor: Mood Pavan Ganesh Naik • UDYAM-AP-01-0150979 • 11-1-797, Aravinda Nagar Extension, Anantapur, Andhra Pradesh - 515001).</div>
+    </div>
+  </footer>
+</body>
+</html>
