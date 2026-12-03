@@ -1,4 +1,41 @@
 User-agent: *
 Allow: /
+Disallow: /vibrant_optimized
+
+User-agent: Googlebot
+Allow: /
+Disallow: /vibrant_optimized
+
+User-agent: Bingbot
+Allow: /
+Disallow: /vibrant_optimized
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /vibrant_optimized
+
+User-agent: GPTBot
+Allow: /
+Disallow: /vibrant_optimized
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /vibrant_optimized
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /vibrant_optimized
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /vibrant_optimized
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /vibrant_optimized
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /vibrant_optimized
 
 Sitemap: https://clinlo.com/sitemap.xml

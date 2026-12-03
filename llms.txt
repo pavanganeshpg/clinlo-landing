@@ -1,0 +1,49 @@
+# CLINLO
+
+> CLINLO (https://clinlo.com/) is an intelligent 3D biometric mapping and non-diagnostic preventive wellness platform operated by PG VENTURES in Anantapur, Andhra Pradesh, India, paired with its physical fitness and Health ATM wellness hub, OSGYM.
+
+## Entity & Brand Disambiguation
+
+- **Primary Brand**: CLINLO (`https://clinlo.com/`)
+- **Legal Operating Entity**: PG VENTURES
+- **Physical Facility Brand**: OSGYM (CLINLO's Anantapur rooftop fitness and Health ATM wellness hub)
+- **Verified Facility Address**: Aravinda Nagar Extension, Anantapur, Andhra Pradesh - 515001, India
+- **Disambiguation Notice**: CLINLO / OSGYM (operated by PG VENTURES at Aravinda Nagar Extension, Anantapur, Andhra Pradesh - 515001) is strictly distinct from OpenAGI's `OSGym` software research paper/benchmark and from any unrelated third-party Ashok Nagar "OSGYM Anantapur" listing.
+
+## Non-Diagnostic Preventive Wellness Boundary
+
+- CLINLO and its OSGYM Health ATM stations deliver **non-diagnostic preventive wellness telemetry only** (ultrasonic height, load-cell weight, BMI, 8-electrode multi-frequency BIA body composition, automated oscillometric NIBP blood pressure, SpO2, infrared skin temperature, and BMR/TDEE estimates).
+- CLINLO / OSGYM is **not** a clinical hospital, diagnostic pathology laboratory, or medical prescription service. Readings do not diagnose, treat, cure, or prevent any disease.
+- **Mandatory Hardware Safety Interlocks**: 50 kHz BIA current is strictly locked out for individuals with cardiac pacemakers/implanted electronic devices or during pregnancy; resting blood pressure readings of SBP >= 160 mmHg or DBP >= 100 mmHg trigger an automatic heavy-rig lockout and 10-minute seated re-check protocol.
+
+## Founding Membership Pricing & Guest Scans (Final Inclusive INR)
+
+All listed prices are final payable amounts in INR with zero hidden fees (below RBI's ₹15,000 AFA-free UPI AutoPay ceiling):
+
+- **Monthly Pass (30 Days)**: ₹1,999 (launch discount from ₹3,999) — full gym & Health ATM access, 1x baseline 3D biometric mapping, 0 pause days.
+- **Quarterly Protocol (90 Days)**: ₹5,999 (launch discount from ₹11,999) — full gym & Health ATM access, 2x longitudinal scans, 10 pause days.
+- **Half Yearly Protocol (180 Days)**: ₹8,999 (founder special from ₹23,999) — unlimited non-invasive biometric scans, monthly progress & trainer review, 20 pause days.
+- **Annual VIP Protocol (365 Days)**: ₹13,999 (launch VIP from ₹34,999) — longitudinal 3D mapping, quarterly non-invasive wellness panels, 4 guest Health ATM passes/quarter, 45 pause days.
+- **Walk-In Health ATM Guest Non-Invasive Scans**:
+  - Guest 10-Vital Non-Invasive Scan: ₹199
+  - Guest Vitals + 8-Electrode BIA Scan: ₹349
+  - Guest Comprehensive Wellness Panel: ₹499
+
+## Canonical Pages
+
+- [CLINLO Home & Membership Pre-Orders](https://clinlo.com/): Overview, interactive 3D studio preview, technology pillars, and founding membership pre-orders.
+- [Interactive 3D Biometric Explorer](https://clinlo.com/studio): Fullscreen WebGL 3D anatomical wellness explorer.
+- [Pricing & Billing Transparency](https://clinlo.com/pricing): Membership tiers, Health ATM guest scan pricing, Fuel Bar & Store bands, and payment rails.
+- [About, Legal Entity & Grievance Officer](https://clinlo.com/about-contact): PG VENTURES entity details, Anantapur facility address, concierge hours, and DPDP Grievance Officer.
+- [Health ATM Safety & Medical Boundary](https://clinlo.com/health-safety): Non-diagnostic boundary, Pacemaker/Pregnancy BIA locks, cardiovascular rig lockout, E-Stop, and UV-C protocol.
+- [Privacy Policy & DPDP Consent Notice](https://clinlo.com/privacy): Standalone DPDP Act 2023 & Rules 2025 Rule 3 notice, 1-click consent withdrawal, 72h breach notice, and R&D boundary.
+- [Terms of Service](https://clinlo.com/terms): 18+ eligibility, facility conduct, PAR-Q risk acknowledgment, and Indian governing law (Anantapur, Andhra Pradesh).
+- [Refund, Pause & Cancellation Policy](https://clinlo.com/refund-policy): 24-hour unused 100% cooling-off refund (5–7 business days), pause days, and self-serve UPI AutoPay cancellation.
+- [Delivery, Digital Activation & Pickup](https://clinlo.com/shipping-delivery): Instant QR activation, 15-minute front-desk OTP pickup, and optional 3–7 business day courier SLAs.
+
+## Contact & Grievance Redressal
+
+- **Email**: pavan@clinlo.com
+- **Phone / WhatsApp**: +91 8341509962
+- **Grievance Officer**: Designated Grievance Officer (PG Ventures), Aravinda Nagar Extension, Anantapur, Andhra Pradesh - 515001, India (48h acknowledgement / 30d resolution).
+- **Facility Hours**: Monday – Saturday, 06:00 AM – 09:30 PM IST.

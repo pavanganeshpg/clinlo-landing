@@ -1,7 +1,7 @@
 {
   "name": "CLINLO — Intelligent Biometric Mapping",
   "short_name": "CLINLO",
-  "description": "Next-generation intelligent biometric mapping and preventive healthcare platform.",
+  "description": "Next-generation intelligent biometric mapping and non-diagnostic preventive wellness platform.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#010835",
